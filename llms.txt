@@ -1,0 +1,19 @@
+# AI Filmmakers Directory — text versions
+
+> Plain-text copies of the AI Filmmakers Directory's pages (aifilmmakersdirectory.com), which load with JavaScript inside a frame crawlers can't open. Same content as the live pages.
+
+- [AI Filmmaking News](https://read.aifilmmakersdirectory.com/news/): twice-weekly AI filmmaking news, every edition in full with sources
+- [AIFD Edge](https://read.aifilmmakersdirectory.com/edge/): describe the job or paste the job post and search every AI Filmmakers Directory profile (matched on what members list on their own profiles; Pro AI filmmakers available now first, ordered by membership, not quality), plus sourced answers on AI video cost, rights and craft
+- [AI Video Tools & Platforms](https://read.aifilmmakersdirectory.com/tools/): The AI video, image and sound tools AI filmmakers use, gathered on AI Filmmakers Directory.
+- [AI Filmmaking Jobs & Gigs](https://read.aifilmmakersdirectory.com/jobs/): Jobs, gigs and paid briefs for AI filmmakers, AI video creators and AI studios, collected in one place on AI Filmmakers Directory.
+- [AI Film Festivals & Competitions](https://read.aifilmmakersdirectory.com/festivals/): AI film festivals and competitions with deadlines, prizes and entry links, plus the winners from AIFD members. Updated every week by the AI Filmmakers Directory.
+- [Deals for AI Filmmakers](https://read.aifilmmakersdirectory.com/deals/): Discounts and credits on AI video tools for AI filmmakers, negotiated by the AI Filmmakers Directory.
+- [AI Filmmaking Schools & Courses](https://read.aifilmmakersdirectory.com/schools/): Schools, courses and training for learning AI filmmaking, listed on AI Filmmakers Directory.
+- [AI Film Investors](https://read.aifilmmakersdirectory.com/investors/): Investors and funds backing AI filmmaking, AI film studios and AI video companies, listed on AI Filmmakers Directory.
+- [The AI Filmmaking Executive Circle](https://read.aifilmmakersdirectory.com/executive-circle/): The AI Filmmaking Executive Circle on AI Filmmakers Directory.
+- [About the AI Filmmakers Directory](https://read.aifilmmakersdirectory.com/about/): What the AI Filmmakers Directory is, who runs it, and how studios, brands and producers use it to find and hire AI filmmakers.
+- [Audit Your AI Filmmaker Profile](https://read.aifilmmakersdirectory.com/audit-your-profile/): Get your AI filmmaker profile audited so it gets found and gets you hired, on AI Filmmakers Directory.
+- [Privacy Policy](https://read.aifilmmakersdirectory.com/privacy/): Privacy Policy for AI Filmmakers Directory.
+- [Terms of Service](https://read.aifilmmakersdirectory.com/terms/): Terms of Service for AI Filmmakers Directory.
+- [AI Film Registry](https://profiles.aifilmmakersdirectory.com/films/): award-winning AI films by AIFD members
+- [Pro member profiles](https://profiles.aifilmmakersdirectory.com/): AIFD Pro AI filmmakers and studios

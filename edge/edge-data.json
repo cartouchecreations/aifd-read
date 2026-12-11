@@ -1,0 +1,956 @@
+{
+ "built": "Dec 10, 2026",
+ "qa": [
+  {
+   "id": "search-order",
+   "door": "hire",
+   "q": "How does AIFD Edge order search results?",
+   "a": [
+    "By membership and confirmed availability, not by quality. AIFD does not rank talent or recommend anyone.",
+    "- First: Pro AI filmmakers on Edge, each with a light. Green means AIFD confirmed by hand that they are taking work now.",
+    "- Then: other Pro members.",
+    "- Then: free members, shown lighter.",
+    "Inside each group, profiles that list more of what you asked for come first. Every match comes from the member's own AIFD profile: the categories, tools, languages and starting rate they chose themselves."
+   ],
+   "src": [
+    {
+     "l": "AIFD Edge search rules",
+     "u": "https://aifilmmakersdirectory.com/pages/edge"
+    }
+   ],
+   "d": "Rules as of Dec 10, 2026"
+  },
+  {
+   "id": "paste-job-post",
+   "door": "hire",
+   "q": "Can I paste my job post to find AI filmmakers?",
+   "a": [
+    "Yes. Paste the post or describe the job in your own words: the format, the tools, the industry, a city, a language, a budget.",
+    "Edge reads it into AIFD's own list of categories and tools, then shows every profile that lists them. If nobody lists it yet, post it as a brief: it's free, AIFD reviews every brief, and Pro AI filmmakers apply with their profiles."
+   ],
+   "src": [
+    {
+     "l": "AIFD Edge",
+     "u": "https://aifilmmakersdirectory.com/pages/edge"
+    },
+    {
+     "l": "Post a brief",
+     "u": "https://aifilmmakersdirectory.com/pages/jobs-gigs#brief"
+    }
+   ],
+   "d": "Dec 10, 2026"
+  },
+  {
+   "id": "cost",
+   "door": "hire",
+   "q": "What does an AI video project cost?",
+   "a": [
+    "Two briefs posted by employers on the AIFD Jobs & Gigs page (approved Nov 20, 2026):",
+    "- New Delphi Media: one 30 to 60 second AI promo video for social, budget $450 - $600, deadline Dec 20.",
+    "- IGM Media: generative and hybrid (live action plus AI) entertainment projects, budget $10,000+, deadline flexible.",
+    "The AIFD brief form offers these budget bands: Under $500, $500 - $2,000, $2,000 - $10,000, $10,000+, Salary / hourly (role), Not sure yet. Two briefs are a small sample, not a market rate."
+   ],
+   "src": [
+    {
+     "l": "AIFD Jobs & Gigs, open briefs",
+     "u": "https://aifilmmakersdirectory.com/pages/jobs-gigs"
+    }
+   ],
+   "d": "Briefs approved Nov 20, 2026"
+  },
+  {
+   "id": "rates",
+   "door": "hire",
+   "q": "What do AI filmmakers charge? Starting rates on AIFD profiles",
+   "a": [
+    "Some Pro AI filmmakers state a starting rate on their AIFD profile:",
+    "- Benjamin Berjon (AI Films): Starting rate: under $500.",
+    "- Gabriel Brien (Crimson Spark Agency): Starting rate: $500+.",
+    "- Vikrant Dubey (AI Film Production): Starting rate: $2,000+.",
+    "- Aya Alqaderi (A2Z World): projects start from $500 for 30 seconds. The final quote depends on the concept, the level of detail, production time, voiceover, and which AI models the project needs.",
+    "The other Pros on Edge do not state a rate on their profile. A starting rate is not a quote: ask for one through a brief."
+   ],
+   "src": [
+    {
+     "l": "AIFD profiles (Berjon, Brien, Dubey as read Oct 29, 2026)",
+     "u": "https://aifilmmakersdirectory.com/detail-page/vikrant-dubey-ai-film-production"
+    },
+    {
+     "l": "Aya Alqaderi, AIFD profile (read Dec 8, 2026)",
+     "u": "https://aifilmmakersdirectory.com/detail-page/aya-alqaderi-a2z-world"
+    }
+   ],
+   "d": "Profiles read Oct 29 and Dec 8, 2026"
+  },
+  {
+   "id": "salaries",
+   "door": "hire",
+   "q": "What do staff AI video roles pay?",
+   "a": [
+    "Pay stated in job posts on the AIFD Gig Board, week of Dec 2, 2026:",
+    "- Whiskey Library, AI Video Editor, Direct Response Ads: $800 - $1,200 / month + bonus.",
+    "- Designity, AI-Enabled Creative Director (US-based): $90K - $110K.",
+    "- Fox Entertainment (FoxNXT), AI Supervisor, Scripted: $114K - $150K.",
+    "- Cineflix, AI Artist, AI Production Unit: CAD 90,000 - 110,000 / year.",
+    "These are salaries for staff roles, not project fees."
+   ],
+   "src": [
+    {
+     "l": "Whiskey Library (Ashby)",
+     "u": "https://jobs.ashbyhq.com/whiskeylibrary/8db268bb-16a7-4188-ba6d-b757349a8c5e"
+    },
+    {
+     "l": "Designity (LinkedIn)",
+     "u": "https://www.linkedin.com/jobs/view/4494548956"
+    },
+    {
+     "l": "Fox Entertainment (LinkedIn)",
+     "u": "https://www.linkedin.com/jobs/view/4473068103"
+    },
+    {
+     "l": "Cineflix (BambooHR)",
+     "u": "https://cineflix.bamboohr.com/careers/106"
+    }
+   ],
+   "d": "Job posts, week of Dec 2, 2026"
+  },
+  {
+   "id": "generation-cost",
+   "door": "hire",
+   "q": "What does AI generation itself cost, and why do quotes change?",
+   "a": [
+    "HappyWan on fal: $0.10 a second at 720p, $0.20 at 1080p (standard tier), 50% off until Dec 14, 00:00 UTC.",
+    "Google Flow retired Veo 3.1 Fast and Quality. Workflows built on them need a re-test and a new quote.",
+    "Model prices and availability change week to week, so a quote is tied to the models it was priced on."
+   ],
+   "src": [
+    {
+     "l": "fal, HappyWan pricing",
+     "u": "https://fal.ai/models/alibaba/happy-wan/text-to-video"
+    },
+    {
+     "l": "Google Flow help, Dec 5",
+     "u": "https://support.google.com/flow/answer/16526234"
+    }
+   ],
+   "d": "Prices as published Dec 7-9, 2026"
+  },
+  {
+   "id": "rights",
+   "door": "hire",
+   "q": "What rights and paperwork should I ask for before I sign?",
+   "a": [
+    "Acquirers ask for documentation: the tools used, how much of the work they did, the tool licence agreements, and the human contribution at each stage.",
+    "The US Copyright Office requires human authorship to be shown and AI content to be disclosed.",
+    "E&O insurance depends on a chain-of-title review. Some insurers added generative-AI exclusions from January 2026; a law firm says they are not yet universal.",
+    "Instagram and Facebook can stop recommending realistic AI content that carries no AI label. Label AI people in client ads.",
+    "This is not legal advice. For anything you sign, check with an entertainment attorney."
+   ],
+   "src": [
+    {
+     "l": "Troutman Pepper Locke, AI in entertainment",
+     "u": "https://www.troutman.com/insights/who-owns-creativity-ai-in-entertainment/"
+    },
+    {
+     "l": "Variety, copyrighting AI-assisted works",
+     "u": "https://variety.com/vip/copyrighting-ai-assisted-films-and-tv-getting-complicated-1236384866/"
+    },
+    {
+     "l": "Lathrop GPM, AI coverage exclusions",
+     "u": "https://www.lathropgpm.com/insights/the-ai-coverage-gap-what-new-insurance-exclusions-mean-for-your-business/"
+    },
+    {
+     "l": "TechCrunch, Dec 2",
+     "u": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+    }
+   ],
+   "d": "Sources dated up to Dec 2, 2026"
+  },
+  {
+   "id": "turnaround",
+   "door": "hire",
+   "q": "How long does an AI video take to make?",
+   "a": [
+    "Edge has no sourced turnaround times yet. The briefs posted on AIFD so far state deadlines (Dec 20; flexible), not how long the work took. Ask for a schedule in the quote, and put your deadline in the brief."
+   ],
+   "src": [
+    {
+     "l": "AIFD Jobs & Gigs, open briefs",
+     "u": "https://aifilmmakersdirectory.com/pages/jobs-gigs"
+    }
+   ],
+   "d": "Not covered yet"
+  },
+  {
+   "id": "consistency",
+   "door": "make",
+   "q": "My character keeps changing face between shots. How do I fix that?",
+   "a": [
+    "Fix it before you generate. As Josh Daws put it: \"Most AI consistency problems are actually pre-production problems.\" Four creators who don't know each other landed on the same fix: build the \"bible\" before the first video shot.",
+    "- Character sheets, plural, at 4K (Josh Daws): a full turnaround (front, side, back) generated at native 4K, a wardrobe detail sheet, a neutral-face expression sheet, and weather and lighting sheets if the story changes them.",
+    "- A \"map\" for every hero prop, too (Ivanna): if an object matters to the story, it gets a sheet, on the same grey studio backdrop as the character.",
+    "- Name your references inside the prompt: @Image1 is the heroine, @Image2 is her umbrella. The model can't keep something consistent if it doesn't know which picture is which.",
+    "- One board per shot (Dan Kuda): each shot gets its own reference frame: framing, set, who's where.",
+    "- Lock the voice-over before any video: timing comes from the voice. Build the shots to it.",
+    "- Check sheet before the expensive render (from Hamza Khalid's Claude Code shorts prompt): one still per shot on a single page, circle anything that drifted, fix only that, then render.",
+    "Not tested by AIFD yet: these are four creators' methods, credited."
+   ],
+   "src": [
+    {
+     "l": "Josh Daws, YouTube Short",
+     "u": "https://youtube.com/shorts/XoNrZMPo9eo"
+    },
+    {
+     "l": "Dan Kuda, YouTube",
+     "u": "https://youtube.com/watch?v=QE9FemXDOP0"
+    },
+    {
+     "l": "ElevenLabs, YouTube",
+     "u": "https://youtube.com/watch?v=8oB9sf1SKhs"
+    }
+   ],
+   "d": "Edge Drop #1, Dec 6, 2026"
+  },
+  {
+   "id": "arabic-lipsync",
+   "door": "make",
+   "q": "Which AI models handle Arabic lip sync and Arabic dialogue with proper pronunciation?",
+   "a": [
+    "Short version: make the Arabic voice first, then lip-sync the face to it. Most video models that generate their own audio don't list Arabic yet.",
+    "The voice:",
+    "- ElevenLabs lists Arabic on all its current speech models (v4, v3, Multilingual v2, Flash v2.5). Multilingual v2 names Saudi and UAE Arabic. Its voice library has Egyptian-accent voices.",
+    "- An outside check: a March 2026 research paper scored ElevenLabs v3 on 7 kinds of Arabic. It sounded natural in all of them. Dialect accuracy was best on Egyptian, MSA and Emirati, and weakest on Moroccan and Saudi. The authors were comparing it to their own model.",
+    "- That model, Habibi, is free and open: 12+ dialects, no diacritics needed. It's a research tool, not an app.",
+    "- Gulf specialists exist: Munsit Emirati (CNTXT AI) and Faseeh (Actualize: Emirati, Najdi, Hijazi, Kuwaiti, Omani, Qatari). Both are built for businesses. The quality claims are their own.",
+    "The lip sync:",
+    "- Lip-sync tools that follow the audio you upload work in any language, Arabic included, as their makers describe them: Higgsfield Lipsync Studio, sync.so (lipsync-2-pro) and Kling's Lip Sync tool. No side-by-side Arabic test was found.",
+    "- Already have a finished English video? HeyGen dubs it into Arabic with lip sync and a clone of the speaker's voice. You pick MSA, or a Gulf, Egyptian or Levantine voice (HeyGen's own page).",
+    "Video models that speak for themselves:",
+    "- Seedance 2.5: Arabic is on a language list from an independent site, not from ByteDance. One review (Sep 2026) found the Arabic voice good but the mouth movement the weakest of every language it tried, and advised silent video plus a separate lip-sync. It didn't publish how it tested.",
+    "- Kling 3.0 speaks Chinese, English, Japanese, Korean and Spanish. Kling 4.0 speaks \"more than ten\" languages. Arabic isn't confirmed on either.",
+    "- Veo 3.1: Google lists English as its prompt language. Gemini Omni Flash publishes no language list. No Arabic evidence for either.",
+    "Before you generate:",
+    "- Pick the dialect before you write, and name it in the prompt: \"Gulf Arabic, Emirati accent\", not just \"Arabic\". A Seedance 2.5 guide says naming the accent works better than the bare language.",
+    "- Add tashkeel to any word that can be read two ways. Research shows missing diacritics cause mispronunciation. This is common practice, not a documented ElevenLabs feature.",
+    "- Have a native speaker of that dialect listen before you deliver.",
+    "Not tested by AIFD yet. Vendor pages say what's supported. Only a listen tells you if it sounds right."
+   ],
+   "src": [
+    {
+     "l": "ElevenLabs, Models overview",
+     "u": "https://elevenlabs.io/docs/overview/models"
+    },
+    {
+     "l": "ElevenLabs, Egyptian accent TTS (Nov 3, 2026)",
+     "u": "https://elevenlabs.io/blog/egyptian-accent-text-to-speech"
+    },
+    {
+     "l": "Habibi paper, arXiv (Mar 31, 2026)",
+     "u": "https://arxiv.org/html/2601.13802v2"
+    },
+    {
+     "l": "CNTXT AI, Munsit Emirati (2026)",
+     "u": "https://www.zawya.com/en/press-release/companies-news/cntxt-ai-introduces-munsit-emirati-tts-the-most-accurate-native-emirati-voice-model-setting-a-new-benchmark-for-arabic-speech-pnmmy6pt"
+    },
+    {
+     "l": "Gulf News, Faseeh (Nov 24, 2025)",
+     "u": "https://gulfnews.com/business/corporate-news/actualize-launches-faseeh-the-first-human-like-arabic-voice-for-the-gcc-1.500357817"
+    },
+    {
+     "l": "Higgsfield, lip sync tools for any language (Nov 26, 2026)",
+     "u": "https://higgsfield.ai/blog/10-best-ai-lip-sync-tools-for-any-language-2026"
+    },
+    {
+     "l": "sync.so docs",
+     "u": "https://sync.so/docs/"
+    },
+    {
+     "l": "Kling, Native Audio and Lip Sync",
+     "u": "https://kling.ai/feature/dubbing-ai"
+    },
+    {
+     "l": "HeyGen, English to Arabic",
+     "u": "https://www.heygen.com/translate/english-to-arabic"
+    },
+    {
+     "l": "Seedance.tv (independent), Seedance 2.5 languages (Aug 28, 2026)",
+     "u": "https://www.seedance.tv/blog/seedance-2-5-supported-languages"
+    },
+    {
+     "l": "Runware, Seedance 2.5 multilingual guide",
+     "u": "https://runware.ai/docs/models/bytedance-seedance-2-5/guides/multilingual"
+    },
+    {
+     "l": "PicassoIA, Seedance 2.5 audio review (Sep 1, 2026)",
+     "u": "https://blog.picassoia.com/seedance-2-5-uncensored-multilingual-audio"
+    },
+    {
+     "l": "The Decoder, Kling 4.0 (Oct 19, 2026)",
+     "u": "https://the-decoder.com/kling-ai-drops-version-4-0-with-stereo-audio-multilingual-lip-sync-and-a-lighter-flash-variant/"
+    },
+    {
+     "l": "Google Cloud, Veo 3.1",
+     "u": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/models/veo/3-1-generate"
+    },
+    {
+     "l": "Google AI Studio, Gemini Omni Flash (Nov 2026)",
+     "u": "https://aistudio.google.com/docs/models/gemini-omni-flash"
+    },
+    {
+     "l": "QCRI, diacritics and Arabic TTS, arXiv (Mar 2026)",
+     "u": "https://arxiv.org/html/2603.01622v1"
+    },
+    {
+     "l": "Missing diacritics in Arabic TTS, arXiv (2025)",
+     "u": "https://arxiv.org/html/2505.20506v1"
+    }
+   ],
+   "d": "Checked Dec 10, 2026"
+  },
+  {
+   "id": "ai-music-timeline",
+   "door": "make",
+   "q": "How can I get an AI music tool to change its mood and rhythm at the exact moments I need, like a film score?",
+   "a": [
+    "Short version: don't ask for one song. Score it in sections that match your cut. ElevenLabs Music lets you type the length of each section. With the other tools, you make each mood separately and join them in the edit.",
+    "The tool that takes timings: ElevenLabs Music",
+    "- A \"composition plan\" breaks the track into up to 30 sections. Each one has its own length (3 seconds to 2 minutes), its own styles to include and avoid, and its own lyrics (ElevenLabs docs).",
+    "- Example: 0:00-0:20 \"calm eerie horror ambience, low drones, sparse\"; 0:20-0:58 \"building suspense, pulsing low strings, heartbeat percussion\"; 0:58-end \"fast intense thriller chase, driving percussion, staccato strings, brass hits\".",
+    "- Write the styles in English. Lyrics can be in any language, Arabic included (ElevenLabs docs).",
+    "- In the web app you can add a section, drag it longer, and set its styles. You can also regenerate one section and keep the rest (ElevenLabs help center).",
+    "- The docs don't promise the change lands on the exact frame. Check where it lands and nudge it in the edit.",
+    "Suno:",
+    "- You can't type timestamps. You control structure instead. In the Song Editor you can add a section with a set number of beats, replace one section with a prompt (\"make this darker\"), extend, crop, and get stems (Suno help).",
+    "- Beats into seconds: at 120 BPM, one beat is half a second, so 0:58 is about beat 116. That's plain arithmetic, not a Suno feature.",
+    "- Suno v6 (Sep 9, 2026) accepts a video as input. Suno doesn't say the music follows your cuts.",
+    "Others:",
+    "- Adobe Firefly Generate Soundtrack: upload your video and the music matches its length, with a prompt suggested from the video. Adobe doesn't say it changes mood at set times.",
+    "- Udio: downloads have been off since Oct 30, 2025, after its Universal deal. You can't take a track out for a film.",
+    "How real scores do it (common practice):",
+    "- Cut the film first, or near enough. Write a cue list: time + what changes (\"0:05 eerie in\", \"0:58 chase hit\").",
+    "- One cue per mood, not one song. Make each a bit longer than the scene.",
+    "- Join them in the edit. Hide the switch under a hard cut, a sound effect, or a riser into a hit at 0:58.",
+    "- Fine-tune the length: DaVinci Resolve Studio can put markers on the beats (AI Detect Music Beats), and Premiere's Remix re-edits a track to the length you set.",
+    "Not tested by AIFD yet. The timing controls are documented. How tight they land on picture is something to check on your own cut."
+   ],
+   "src": [
+    {
+     "l": "ElevenLabs, Composition plans",
+     "u": "https://elevenlabs.io/docs/eleven-api/guides/how-to/music/composition-plans"
+    },
+    {
+     "l": "ElevenLabs, Music overview",
+     "u": "https://elevenlabs.io/docs/overview/capabilities/music"
+    },
+    {
+     "l": "ElevenLabs help, editing sections",
+     "u": "https://elevenlabs.io/docs/help-center/product/core-capabilities/music/how-can-i-edit-my-track-add-or-remove-sections-or-change-the-style-of-a-specific-part-in-eleven-music"
+    },
+    {
+     "l": "ElevenLabs, Music inpainting",
+     "u": "https://elevenlabs.io/docs/eleven-api/guides/how-to/music/inpainting"
+    },
+    {
+     "l": "Suno help, Song Editor",
+     "u": "https://help.suno.com/en/articles/6141505"
+    },
+    {
+     "l": "Suno, Introducing v6 (Sep 9, 2026)",
+     "u": "https://suno.com/release-notes/introducing-v6"
+    },
+    {
+     "l": "Adobe, Firefly soundtrack for a video",
+     "u": "https://helpx.adobe.com/firefly/web/work-with-audio-and-video/work-with-audio/generate-soundtrack-for-an-uploaded-video.html"
+    },
+    {
+     "l": "Digital Music News, Udio downloads off (Oct 31, 2025)",
+     "u": "https://www.digitalmusicnews.com/2025/10/31/udio-downloads-disabled-umg-deal/"
+    },
+    {
+     "l": "No Film School, Resolve 20 beat markers (2025)",
+     "u": "https://nofilmschool.com/davinci-resolve-20-0-1-update"
+    },
+    {
+     "l": "Adobe, Remix in Premiere Pro",
+     "u": "https://helpx.adobe.com/premiere-pro/using/video/remix-audio-in-premiere-pro-video.html"
+    }
+   ],
+   "d": "Checked Dec 10, 2026"
+  },
+  {
+   "id": "music-or-picture-first",
+   "door": "make",
+   "q": "When I have a full soundtrack or song for my film, should I cut to the music, or edit first and match the music after?",
+   "a": [
+    "Short version: it depends on what leads. If the song IS the structure (music video, montage, most ads built on one track), music first. If the story leads (drama, short film), cut picture first and fit or score the music after. Both are standard.",
+    "Picture first: the film and TV norm",
+    "- The editor cuts with temporary music. When the cut is near final, the director and composer sit down for a \"spotting session\": they go scene by scene and decide where each cue starts and stops (Sound On Sound, 2015).",
+    "- It isn't rigid. The same composer says work often starts before picture lock, and edit changes during scoring are \"more rule than exception\".",
+    "- One warning, common practice: don't fall in love with the temp. If you watch your cut fifty times with a song you can't use, nothing else will feel right.",
+    "Music first: when the song is the spine",
+    "- Music videos, dance, montages, and ads cut to one track: you cut on the beats and the lyrics.",
+    "- Features do it too. On Baby Driver, Edgar Wright picked the songs before the script was finished, and the editor said \"every line or beat in a song was a shot and we couldn't change the music\" (Art of the Cut, 2017).",
+    "- Sergio Leone asked Ennio Morricone to write and record the music for Once Upon a Time in the West before shooting, and played it on location (Morricone, Sight and Sound, 2006).",
+    "For AI films: an extra reason to start with the music",
+    "- AI clips come out at fixed lengths. If your song is locked before you generate, you can plan each shot to a beat or a line and ask for the right length. You waste fewer generations. That's our reasoning, not a published study.",
+    "A workflow that works both ways:",
+    "- Rough cut to your song, or to a temp track.",
+    "- Lock the picture.",
+    "- Final music: keep the song and fit it, or make new cues timed to your cut (see the answer on AI music that follows the timeline).",
+    "- Fit the length: Premiere's Remix re-edits a track to a set length. DaVinci Resolve Studio can put markers on the beats so you can snap cuts to them.",
+    "- When rhythm and feeling disagree, keep the feeling. Walter Murch ranks emotion first (51%) and rhythm third (10%) when judging a cut (In the Blink of an Eye)."
+   ],
+   "src": [
+    {
+     "l": "Sound On Sound, Technical skills for the film & TV composer (Apr 2015)",
+     "u": "https://www.soundonsound.com/techniques/sound-vision"
+    },
+    {
+     "l": "Art of the Cut: Baby Driver (Jul 22, 2017)",
+     "u": "https://www.provideocoalition.com/aotc-baby-driver/"
+    },
+    {
+     "l": "Morricone interview, Sight and Sound (2006)",
+     "u": "https://www.bfi.org.uk/sight-and-sound/interviews/if-you-want-call-yourself-composer-you-follow-every-step-instrumentation-ennio-morricone-interviewed-2006"
+    },
+    {
+     "l": "Walter Murch's Rule of Six (StudioBinder summary)",
+     "u": "https://www.studiobinder.com/blog/walter-murch-rule-of-six/"
+    },
+    {
+     "l": "Adobe, Remix in Premiere Pro",
+     "u": "https://helpx.adobe.com/premiere-pro/using/video/remix-audio-in-premiere-pro-video.html"
+    },
+    {
+     "l": "No Film School, Resolve 20 beat markers (2025)",
+     "u": "https://nofilmschool.com/davinci-resolve-20-0-1-update"
+    }
+   ],
+   "d": "Checked Dec 10, 2026"
+  },
+  {
+   "id": "story-engagement",
+   "door": "make",
+   "q": "When writing a short film or an ad, what keeps it engaging so every shot pulls the viewer into the next? And what does every film need beyond the shots?",
+   "a": [
+    "Short version: people keep watching because they want to know what happens next to someone they care about. Beautiful shots can't do that on their own. The story has to.",
+    "What every film needs:",
+    "- Someone to care about. Pixar director Andrew Stanton calls \"make me care\" the greatest story commandment (TED, 2012). Pixar's story rules add: we admire a character for trying more than for succeeding.",
+    "- A want, and a cost if they fail. \"What are the stakes? Give us reason to root for the character. What happens if they don't succeed?\" (Pixar rule 16).",
+    "- Cause and effect. The South Park writers' rule: if your scenes join with \"and then\", it's boring. Join them with \"therefore\" or \"but\" (Parker and Stone, NYU, 2011).",
+    "- Change. The person or the situation ends different from how it started.",
+    "What pulls the viewer from shot to shot:",
+    "- Let them do some of the work. Stanton's \"2+2\" rule: don't give the audience 4, give them 2+2 and let them add it up.",
+    "- Common practice: each shot answers a small question and raises a new one. Who is that? What's in the box? Why is she running?",
+    "- Cut for feeling first. Walter Murch ranks emotion as the most important reason for a cut (51%), ahead of story and rhythm (In the Blink of an Eye).",
+    "For ads:",
+    "- Google's ABCDs: Attention (hook early), Branding (early and often), Connection (make people think or feel something), Direction (ask them to act). Google's own Kantar study linked them to a 30% lift in short-term sales likelihood. It's Google's study, of YouTube ads.",
+    "- See also the answer on the first 2 seconds of an AI ad.",
+    "Try this before you generate a single shot:",
+    "- Fill in Pixar's story spine (rule 4): \"Once upon a time there was ___. Every day, ___. One day ___. Because of that, ___. Because of that, ___. Until finally ___.\"",
+    "- List your scenes. Between each pair, write \"therefore\" or \"but\". Where you can only write \"and then\", cut the scene or fix it.",
+    "- Ask of every shot: what does the viewer want to know right now?",
+    "This works the same for a kids' story film. That's common practice, not a separate study."
+   ],
+   "src": [
+    {
+     "l": "Andrew Stanton, The clues to a great story (TED, Feb 2012)",
+     "u": "https://www.ted.com/talks/andrew_stanton_the_clues_to_a_great_story"
+    },
+    {
+     "l": "/Film, Stanton on \"2+2\"",
+     "u": "https://www.slashfilm.com/2228181/quote-of-the-day-andrew-stanton-audience/"
+    },
+    {
+     "l": "Pixar's rules of storytelling, Emma Coats (NYFA, Oct 29, 2014)",
+     "u": "https://www.nyfa.edu/student-resources/pixars-rules-for-great-storytelling/"
+    },
+    {
+     "l": "Parker and Stone, \"therefore/but\" (No Film School, 2015)",
+     "u": "https://nofilmschool.com/2015/04/tony-zhou-storytelling-video-essay-f-fake-therefore-but-and-then"
+    },
+    {
+     "l": "Walter Murch's Rule of Six (StudioBinder summary)",
+     "u": "https://www.studiobinder.com/blog/walter-murch-rule-of-six/"
+    },
+    {
+     "l": "Google Ads Help, the ABCDs (Kantar, Apr 2021)",
+     "u": "https://support.google.com/google-ads/answer/14783551"
+    }
+   ],
+   "d": "Checked Dec 10, 2026"
+  },
+  {
+   "id": "ad-hook",
+   "door": "make",
+   "q": "What should the first 2 seconds of an AI ad do?",
+   "a": [
+    "Everyone has the same models now. The look doesn't sell anymore. The story does. Every ad that works has these five things:",
+    "- A hook in the first 2 seconds. A face, a problem, or something that shouldn't be there.",
+    "- One person, one problem. Not \"busy professionals\". Her, late, coffee everywhere.",
+    "- One turn. The moment the product shows up and things change.",
+    "- A result you can SEE. Not \"feel more confident\". The stain gone. The phone ringing.",
+    "- One ask. One. \"Tap to try it.\" Not three.",
+    "Before you generate anything, write those five lines. If you can't, you don't have an ad yet. You have a pretty clip."
+   ],
+   "src": [
+    {
+     "l": "Edge Drop #2: AI ads that sell (YouTube search data via vidIQ)",
+     "u": ""
+    }
+   ],
+   "d": "Edge Drop #2, Dec 6, 2026"
+  },
+  {
+   "id": "microdrama-platforms",
+   "door": "make",
+   "q": "Which AI microdrama platforms actually pay creators?",
+   "a": [
+    "Great splits, tiny audiences. Their terms as read on Nov 12, 2026:",
+    "- Drama Drama: 80% to you, non-exclusive, $10 payout minimum. But a month after launch it had 11 creators and 12 followers in total.",
+    "- Escape.ai: 70% of net, non-exclusive, and the strongest \"no AI training on your work\" clause found. No view counts shown anywhere.",
+    "- StoReel: $34M raised and a real app. But they choose which series they distribute, and the rates aren't public.",
+    "- Vigloo: 400+ titles in 10 languages. Open publishing for outside creators was promised for the second half of 2026. Worth watching.",
+    "The catch: no public proof was found that any of these platforms has paid an outside creator yet. 80% of nothing is nothing. The most reliable money today is getting hired by a studio that makes microdramas.",
+    "The rules: non-exclusive only, always. Never pay to get distributed. Read the rights clause before you enter any contest."
+   ],
+   "src": [
+    {
+     "l": "Platform terms, read Nov 12, 2026",
+     "u": ""
+    },
+    {
+     "l": "Edge Drop #3: Where AI microdramas actually pay",
+     "u": ""
+    }
+   ],
+   "d": "Edge Drop #3, Dec 6, 2026"
+  },
+  {
+   "id": "land-a-gig",
+   "door": "make",
+   "q": "How do I apply for an AI video gig and actually get picked?",
+   "a": [
+    "Most people apply the same way: \"Hi, I'm interested, here's my reel.\" That's how you end up in the pile.",
+    "- Read the brief twice. If they list 5 requirements and you meet 3, skip it.",
+    "- Apply EXACTLY the way they ask. Not following the instructions is the fastest way to get skipped.",
+    "- Show them THEIR project, not your whole reel. One to three pieces that match the brief beat a 3-minute reel.",
+    "- Name the tools they named, and what you made with them.",
+    "- Send your AIFD profile link as your portfolio: reel at the top, tools listed, contact info working.",
+    "- Be early. A post that's 3 hours old can already have dozens of comments.",
+    "- Follow up once. No answer after 3 or 4 days? One short, friendly nudge. Then move on."
+   ],
+   "src": [
+    {
+     "l": "Edge: How to land an AI video gig",
+     "u": ""
+    },
+    {
+     "l": "Audit your AIFD profile",
+     "u": "https://aifilmmakersdirectory.com/pages/audit-your-profile"
+    }
+   ],
+   "d": "Edge bank, Dec 6, 2026"
+  },
+  {
+   "id": "charge-ugc",
+   "door": "make",
+   "q": "How much should I charge for a 30-second AI ad?",
+   "a": [
+    "Edge has no rate card. What it has is real numbers from AIFD:",
+    "- A brief posted on AIFD Jobs & Gigs: one 30 to 60 second AI promo video for social, budget $450 - $600 (New Delphi Media, approved Nov 20, 2026).",
+    "- Starting rates Pros publish on their own AIFD profiles: under $500, $500+, and $2,000+. One Pro states projects from $500 for 30 seconds, with the final quote depending on the concept, detail, production time, voiceover and which AI models the project needs.",
+    "Model prices change week to week, so tie every quote to the models it was priced on."
+   ],
+   "src": [
+    {
+     "l": "AIFD Jobs & Gigs, open briefs",
+     "u": "https://aifilmmakersdirectory.com/pages/jobs-gigs"
+    },
+    {
+     "l": "AIFD profiles (Berjon, Brien, Dubey as read Oct 29, 2026)",
+     "u": "https://aifilmmakersdirectory.com/detail-page/vikrant-dubey-ai-film-production"
+    },
+    {
+     "l": "Aya Alqaderi, AIFD profile (read Dec 8, 2026)",
+     "u": "https://aifilmmakersdirectory.com/detail-page/aya-alqaderi-a2z-world"
+    }
+   ],
+   "d": "Briefs Nov 20; profiles Oct 29 and Dec 8, 2026"
+  }
+ ],
+ "pros": [
+  {
+   "n": "Benjamin Berjon",
+   "co": "AI Films",
+   "u": "benjamin-berjon-ai-films",
+   "st": "unset",
+   "conf": "",
+   "cat": [
+    "UGC ads",
+    "Microdramas"
+   ],
+   "tags": [
+    "AI Video Generation",
+    "AI Editing / Post-Production",
+    "AI Storytelling / Creative Direction",
+    "AI Motion / Animation",
+    "AI Avatars / Digital Humans",
+    "AI Voice / Sound Design",
+    "Kling",
+    "ElevenLabs",
+    "Flux",
+    "Seedance",
+    "Higgsfield",
+    "Short-Form Videos",
+    "UGC Ads",
+    "Personal Branding",
+    "Beauty / Cosmetics",
+    "TikTok Videos",
+    "Instagram Videos",
+    "Youtube Shorts",
+    "Youtube Videos",
+    "LinkedIn Videos",
+    "Fiction",
+    "Music Video",
+    "Direct-to-Consumer (DTC) Brands",
+    "Cinematic",
+    "Thriller / Sci-fi /Horror / Mystery / Fantasy",
+    "Microdramas",
+    "Hybrid Production",
+    "MiniMax",
+    "Seedance 2.5",
+    "Starting rate: under $500"
+   ]
+  },
+  {
+   "n": "Gabriel Brien",
+   "co": "Crimson Spark Agency",
+   "u": "gabriel-brien-crimson-spark-agency",
+   "st": "now",
+   "conf": "Said available on the AIFCA post, Tue Dec 8, 2026",
+   "cat": [
+    "Microdramas",
+    "Commercials"
+   ],
+   "tags": [
+    "AI Video Generation",
+    "AI Editing / Post-Production",
+    "AI Storytelling / Creative Direction",
+    "AI Previsualization / Concept Development",
+    "AI Motion / Animation",
+    "AI Avatars / Digital Humans",
+    "AI Voice / Sound Design",
+    "Runway",
+    "Veo",
+    "Kling",
+    "Midjourney",
+    "ElevenLabs",
+    "Seedance",
+    "Higgsfield",
+    "Media/AI Research/Podcast",
+    "Consulting",
+    "Luxury Real Estate",
+    "Prompt Engineering",
+    "Character Consistency",
+    "Product Demos",
+    "Hospitality",
+    "Retail",
+    "Manufacturing",
+    "HeyGen",
+    "Topaz",
+    "Instagram Videos",
+    "Music Video",
+    "Film Producers / Production Companies",
+    "Direct-to-Consumer (DTC) Brands",
+    "Microdramas",
+    "Suno",
+    "Hybrid Production",
+    "Starting rate: $500+",
+    "Open to monthly retainer",
+    "Open to relocation",
+    "Commercials / Advertising",
+    "English",
+    "French"
+   ]
+  },
+  {
+   "n": "Gavin Carlton",
+   "co": "AI Films",
+   "u": "gavin-carlton-ai-films",
+   "st": "unset",
+   "conf": "",
+   "cat": [
+    "UGC ads",
+    "Microdramas"
+   ],
+   "tags": [
+    "AI Video Generation",
+    "AI Editing / Post-Production",
+    "AI Storytelling / Creative Direction",
+    "Kling",
+    "ElevenLabs",
+    "Seedance",
+    "NanoBanana",
+    "Higgsfield",
+    "Character Consistency",
+    "Short-Form Videos",
+    "UGC Ads",
+    "Ecommerce",
+    "Healthcare / MedTech",
+    "Beauty / Cosmetics",
+    "ChatGPT",
+    "Gemini",
+    "Topaz",
+    "Magnific",
+    "Documentary",
+    "Direct-to-Consumer (DTC) Brands",
+    "Cinematic",
+    "Comedic",
+    "Microdramas",
+    "Suno",
+    "AI Claymation",
+    "Photoshop",
+    "After Effects",
+    "Claude",
+    "AI VFX / Visual Effects"
+   ]
+  },
+  {
+   "n": "Jeff Richter",
+   "co": "Beautiful Pictures Inc.",
+   "u": "jeff-richter-beautiful-pictures-inc-",
+   "st": "unset",
+   "conf": "",
+   "cat": [
+    "Microdramas"
+   ],
+   "tags": [
+    "AI Editing / Post-Production",
+    "AI Storytelling / Creative Direction",
+    "Short-Form Videos",
+    "Beauty / Cosmetics",
+    "Documentary",
+    "Long Form",
+    "Music Video",
+    "Comedic",
+    "Microdramas",
+    "Award-Winning",
+    "Hybrid Production",
+    "Entertainment",
+    "Historical Content"
+   ]
+  },
+  {
+   "n": "Steve Tapia",
+   "co": "Pixel Storm AI",
+   "u": "steve-tapia-pixel-storm-ai",
+   "st": "unset",
+   "conf": "",
+   "cat": [
+    "UGC ads"
+   ],
+   "tags": [
+    "AI Video Generation",
+    "AI Editing / Post-Production",
+    "AI Storytelling / Creative Direction",
+    "AI Motion / Animation",
+    "AI Avatars / Digital Humans",
+    "AI Voice / Sound Design",
+    "Sora",
+    "Veo",
+    "Kling",
+    "Midjourney",
+    "ElevenLabs",
+    "Seedance",
+    "NanoBanana",
+    "Higgsfield",
+    "Real Estate",
+    "Luxury Real Estate",
+    "Character Consistency",
+    "Voice Cloning",
+    "Short-Form Videos",
+    "UGC Ads",
+    "Personal Branding",
+    "Ecommerce",
+    "HeyGen",
+    "ChatGPT",
+    "Gemini",
+    "Freepik",
+    "Topaz",
+    "Magnific",
+    "VEED",
+    "Long Form",
+    "TikTok Videos",
+    "Instagram Videos",
+    "Youtube Videos",
+    "Corporate / Founder Story",
+    "Direct-to-Consumer (DTC) Brands",
+    "Cinematic",
+    "Suno",
+    "DaVinci Resolve",
+    "Photoshop",
+    "Claude",
+    "Entertainment",
+    "MiniMax",
+    "Magica",
+    "Remote only"
+   ]
+  },
+  {
+   "n": "Vikrant Dubey",
+   "co": "AI Film Production",
+   "u": "vikrant-dubey-ai-film-production",
+   "st": "unset",
+   "conf": "",
+   "cat": [
+    "Microdramas",
+    "Commercials"
+   ],
+   "tags": [
+    "AI Video Generation",
+    "AI Editing / Post-Production",
+    "AI Storytelling / Creative Direction",
+    "AI Previsualization / Concept Development",
+    "Runway",
+    "Kling",
+    "Midjourney",
+    "ElevenLabs",
+    "Seedance",
+    "NanoBanana",
+    "Higgsfield",
+    "Prompt Engineering",
+    "Character Consistency",
+    "Short-Form Videos",
+    "Long Form",
+    "Instagram Videos",
+    "Youtube Videos",
+    "App Developers / Gaming Companies",
+    "Film Producers / Production Companies",
+    "Direct-to-Consumer (DTC) Brands",
+    "Cinematic",
+    "Romance",
+    "Thriller / Sci-fi /Horror / Mystery / Fantasy",
+    "Microdramas",
+    "Suno",
+    "After Effects",
+    "Entertainment",
+    "Seedance 2.5",
+    "Starting rate: $2,000+",
+    "Open to monthly retainer",
+    "Open to full-time employment",
+    "Commercials / Advertising",
+    "English"
+   ]
+  },
+  {
+   "n": "Jonathan Wilson",
+   "co": "Studio of Worlds",
+   "u": "studio-of-worlds",
+   "st": "unset",
+   "conf": "",
+   "cat": [
+    "Previs & concept"
+   ],
+   "tags": [
+    "AI Video Generation",
+    "AI Editing / Post-Production",
+    "AI Previsualization / Concept Development",
+    "AI Motion / Animation",
+    "AI Avatars / Digital Humans",
+    "Runway",
+    "Kling",
+    "Midjourney",
+    "ElevenLabs",
+    "Prompt Engineering",
+    "Character Consistency",
+    "Short-Form Videos",
+    "ChatGPT",
+    "Documentary",
+    "Music Video",
+    "Suno",
+    "Meshy AI",
+    "DaVinci Resolve",
+    "Photoshop",
+    "After Effects",
+    "Unreal Engine",
+    "Claude",
+    "Historical Content",
+    "Seedance 2.5"
+   ]
+  },
+  {
+   "n": "Aya Alqaderi",
+   "co": "A2Z World",
+   "u": "aya-alqaderi-a2z-world",
+   "st": "now",
+   "conf": "Confirmed available by AIFD in person, Tue Dec 8, 2026",
+   "cat": [
+    "Commercials",
+    "Animation"
+   ],
+   "tags": [
+    "AI Video Generation",
+    "AI Storytelling / Creative Direction",
+    "AI Motion / Animation",
+    "AI Voice / Sound Design",
+    "Veo",
+    "Kling",
+    "ElevenLabs",
+    "Seedance",
+    "NanoBanana",
+    "Higgsfield",
+    "Real Estate",
+    "Luxury Real Estate",
+    "Character Consistency",
+    "Hospitality",
+    "Beauty / Cosmetics",
+    "Cinematic",
+    "Suno",
+    "Seedance 2.5",
+    "Starting rate: $500+",
+    "Commercials / Advertising",
+    "English",
+    "Arabic",
+    "OmniFlash",
+    "Remote working"
+   ]
+  },
+  {
+   "n": "Alex Lang",
+   "co": "Alex Lang Media",
+   "u": "alex-lang-media",
+   "st": "now",
+   "conf": "Said available on the AIFCA post, Wed Dec 9, 2026",
+   "cat": [
+    "Short-Form Videos"
+   ],
+   "tags": [
+    "AI Video Generation",
+    "AI Storytelling / Creative Direction",
+    "Veo",
+    "Seedance",
+    "NanoBanana",
+    "Character Consistency",
+    "Short-Form Videos",
+    "Nonprofits",
+    "ChatGPT",
+    "Experimental / Abstract Artists",
+    "Film Producers / Production Companies",
+    "Cinematic",
+    "Surreal",
+    "Award-Winning",
+    "DaVinci Resolve",
+    "Photoshop",
+    "Hybrid Production",
+    "Entertainment",
+    "Marketing Agencies",
+    "MiniMax",
+    "Starting rate: $5,000+",
+    "Commercials / Advertising",
+    "Branded Content",
+    "OmniFlash"
+   ]
+  }
+ ]
+}
