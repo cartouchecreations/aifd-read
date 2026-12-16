@@ -1,0 +1,1168 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIFD Edge: every day in AI filmmaking. Find an AI filmmaker, and straight answers on cost and rights</title>
+<meta name="description" content="Free for everyone. AI filmmaking news, checked answers and top jobs for AI filmmakers; for producers, search every AI Filmmakers Directory profile and see the AIFD Pro filmmakers available now, matched on their own profiles. Sourced answers on what AI video costs and rights before you sign.">
+<link rel="canonical" href="https://read.aifilmmakersdirectory.com/edge/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://read.aifilmmakersdirectory.com/edge/"><meta property="og:title" content="AIFD Edge: every day in AI filmmaking. Find an AI filmmaker, and straight answers on cost and rights"><meta property="og:description" content="Free for everyone. AI filmmaking news, checked answers and top jobs for AI filmmakers; for producers, search every AI Filmmakers Directory profile and see the AIFD Pro filmmakers available now, matched on their own profiles. Sourced answers on what AI video costs and rights before you sign.">
+<meta property="og:image" content="https://profiles.aifilmmakersdirectory.com/brand/aifd-og-1200x630.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://profiles.aifilmmakersdirectory.com/brand/aifd-icon-lens-d-1024.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,700..900&family=Inter:wght@400;600;700;800&display=swap">
+<style>
+/* AIFD Edge v4 (2026-12-13, Alex): ALL BLACK like the AI Tools & Platforms page. Black page #0b0b0b, dark cards #141414.
+   Red #ff4026 = buttons + accent (black text on red 5.6:1; red text on #141414 5.3:1).
+   Studio Lavender, used sparingly (tags, Ask box frame, film labels, job pay), re-checked for a dark page:
+     --lav #c9c2ff fill with black text 11.1:1, or as text on #141414 11.1:1; --lavtint #221f3a with --lavink #efedff 13.8:1.
+     The light-page text shade #5b4bd6 is NOT used here (3.0:1 on #141414 fails AA).
+   Green #15a352 = "Available now" only. Muted text #a8a8a8 on #141414 = 7.8:1.
+   History: v3.x light/dark CSS in _old versions/edge-2026-12-13-pre-v4-black-makeover.css. */
+:root{color-scheme:dark;--bg:#0b0b0b;--surface:#141414;--surface2:#1c1c1c;--line:#2a2a2a;--line2:#3a3a3a;--ink:#f2f2f0;--mute:#a8a8a8;
+  --red:#ff4026;--red-hi:#ff5a40;--redtx:#ff4026;--onred:#0b0b0b;--green:#15a352;--lav:#c9c2ff;--lavtint:#221f3a;--lavink:#efedff;--hair:rgba(255,255,255,.14)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg)}
+body{color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-stretch:80%;letter-spacing:-.01em;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(24px,2.6vw,30px);font-weight:800}
+h3{font-size:19px;font-weight:800}
+small{font-weight:500;color:var(--mute);font-size:13px}
+[hidden]{display:none!important}
+.vh{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+:focus-visible{outline:3px solid var(--lav);outline-offset:2px}
+
+/* controls */
+button,.btn{font:700 16px/1 Inter,system-ui,sans-serif;min-height:46px;border-radius:10px;border:1.5px solid var(--line2);background:transparent;color:var(--ink);padding:0 18px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;gap:6px}
+.btn.acc{background:var(--red);border-color:var(--red);color:var(--onred)}
+.btn.acc:hover{background:var(--red-hi)}
+.btn.ghost{border-color:var(--line2);font-weight:700}
+.btn.ghost:hover{border-color:var(--ink)}
+button:disabled{opacity:.6;cursor:wait}
+input,select,textarea{font:16px/1.4 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line2);border-radius:10px;padding:11px 13px;width:100%}
+input::placeholder,textarea::placeholder{color:#8a8a8a}
+textarea{resize:vertical}
+label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px}
+.row2{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row2>label{flex:1 1 200px}
+.err{color:#ff7a66;font-weight:600;margin:8px 0 0}
+.ok{color:#3ccf7e;font-weight:700;margin:8px 0 0}
+.fine{font-size:13px;color:var(--mute);margin:10px 0 0}
+.fine a{color:var(--red);font-weight:700;text-decoration:none}
+.more{font-weight:700;font-size:14.5px;color:var(--red);text-decoration:none;white-space:nowrap}
+.more:hover{text-decoration:underline}
+
+/* stage: lockup + the two view buttons + the Pro line */
+.stage{background:#000;color:var(--ink);padding:clamp(22px,3.4vw,40px) max(5vw,16px) 0;border-bottom:4px solid var(--red)}
+.mast{display:flex;flex-direction:column;align-items:center;text-align:center}
+.mast h1.edge-big{margin:0;padding:0;line-height:0;font-size:0}
+.edge-lock{display:block;width:clamp(220px,40vw,440px);height:auto;margin:0 auto}
+.edge-by{color:#d6d6d6;margin:6px 0 0;letter-spacing:.2em;text-transform:uppercase;font-weight:700;font-size:clamp(12px,1.4vw,15px)}
+.views{padding:clamp(16px,2.4vw,24px) 0 clamp(16px,2.4vw,22px)}
+.vwrap{max-width:760px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.views button{min-height:58px;border-radius:999px;font:800 clamp(17px,1.9vw,21px)/1.1 Archivo,Inter,sans-serif;font-stretch:85%;border:2px solid var(--red);background:transparent;color:#fff;padding:0 14px}
+.views button:hover{background:rgba(255,64,38,.12)}
+.views button[aria-pressed=true]{background:var(--red);color:var(--onred)}
+.proline{max-width:760px;margin:14px auto 0;text-align:center;color:#d6d6d6;font-size:14.5px;line-height:1.5}
+.proline a{color:var(--red);font-weight:800;text-decoration:none;white-space:nowrap}
+.proline a:hover{text-decoration:underline}
+@media(max-width:520px){.vwrap{grid-template-columns:1fr;gap:10px}.views button{min-height:54px}.proline{font-size:14px;text-align:left}}
+
+/* flow: one column of cards; the ad rail sits beside the top cards on wide screens */
+.flow{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;max-width:1120px;margin:0 auto;padding:22px max(4vw,14px) 30px;align-items:start}
+.sec{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:clamp(16px,2.4vw,24px)}
+.sh{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px}
+.sh .more{margin-left:auto}
+.one{margin:6px 0 14px;color:var(--mute);max-width:62ch}
+.tag3{background:var(--lav);color:#141414;font:800 11.5px/1 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:6px 10px}
+/* view switching: one DOM, order changes per side */
+html:not([data-view=pr]) .only-pr,html[data-view=pr] .only-mk{display:none!important}
+#news{order:10}#ask{order:20}.rail{order:25}#films{order:30}#jobs{order:40}#deals{order:50}#trending{order:60}
+#library{order:80}.getlisted{order:90}#waitlist{order:95}.partners{order:99}
+html[data-view=pr] #films{order:20}html[data-view=pr] #door-hire{order:30}html[data-view=pr] #pros{order:40}html[data-view=pr] .rail{order:45}
+html[data-view=pr] #hire{order:50}html[data-view=pr] #ask{order:60}
+html[data-view=pr] #postbrief{order:5}
+/* 2026-12-13 (Alex): producers see the same Films block (day + week) as filmmakers; order 20 = after Post a brief + News, before Find */
+@media(min-width:1100px){
+  .flow{grid-template-columns:minmax(0,1fr) 300px;column-gap:24px}
+  .flow>*{grid-column:1}
+  .flow>.rail{grid-column:2;grid-row:1/span 3}
+}
+
+/* news */
+.nl{list-style:none;margin:10px 0 0;padding:0}
+.nl li{border-top:1px solid var(--line)}
+.nl a{display:block;padding:11px 0;color:var(--ink);text-decoration:none;font-size:16px;font-weight:600;line-height:1.4}
+.nl a::before{content:"›";color:var(--red);font-weight:800;margin-right:10px}
+.nl a:hover{color:var(--red)}
+/* 2026-12-15 (Alex): edition video under the headlines, both views. 9:16, max 360px beside its caption; full width on phone */
+.nvid{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:14px 22px;align-items:start;margin-top:14px;padding-top:16px;border-top:1px solid var(--line)}
+.nv{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#000;border:1px solid var(--line2);border-radius:14px;object-fit:cover}
+.nvtxt{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding-top:4px}
+.nvh{margin:0;font:900 clamp(22px,2.6vw,30px)/1.02 Archivo,Inter,sans-serif;font-stretch:85%;text-transform:uppercase;color:#fff}
+.nvcap{margin:0 0 4px;font-size:14px;font-weight:600;color:var(--mute)}
+@media(max-width:620px){.nvid{grid-template-columns:minmax(0,1fr)}.nvtxt{order:-1;padding-top:0}}
+
+/* ask: Studio Lavender frame, so it can never be mistaken for the library filter */
+.ask{background:linear-gradient(180deg,var(--lavtint),var(--surface) 85%);border:2px solid var(--lav)}
+/* v4b (Alex): the question is a big full-width prompt box on its own row; email + Ask on the row below */
+.askform{display:flex;flex-direction:column;gap:10px}
+.askform textarea{display:block;width:100%;font-size:19px;line-height:1.45;border:2px solid #d6d6d6;border-radius:12px;padding:14px 16px;min-height:calc(3 * 1.45em + 32px);max-height:340px;background:#0b0b0b;resize:vertical;field-sizing:content}
+.askform textarea:focus{border-color:var(--lav)}
+.askrow2{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;max-width:560px}
+.askrow2 input,.askrow2 .btn{min-height:52px}
+.askrow2 .btn{font-size:18px;padding:0 30px}
+@media(max-width:560px){.askrow2{grid-template-columns:1fr;max-width:none}.askrow2 .btn{width:100%}}
+.inst{margin-top:14px;border-top:1px solid var(--line2);padding-top:14px;display:flex;flex-direction:column;gap:10px}
+.inst .busy{font-weight:700;margin:0}
+.inst .busy::after{content:"";display:inline-block;width:14px;height:14px;margin-left:8px;vertical-align:-2px;border:2px solid var(--red);border-right-color:transparent;border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.inst .busy::after{animation:none}}
+#instOut{display:flex;flex-direction:column;gap:10px}
+#instOut p{margin:0}
+#instOut .a p{margin:0 0 8px}
+#instOut .a ul{margin:0 0 8px;padding-left:20px}
+#instOut .a li{margin:3px 0}
+.inst .lbl.warn{align-self:flex-start;border:1.5px dashed var(--lav);color:var(--lav);border-radius:999px;padding:5px 12px;font-weight:800;font-size:13px}
+.inst .checked{font-weight:600}
+.inst .checked a,.inst .src a{color:var(--red)}
+.inst .src{font-size:13.5px;color:var(--mute)}
+.inst .srcl{margin:0;padding-left:18px;font-size:13.5px;color:var(--mute)}
+.inst .srcl li{margin:3px 0;overflow-wrap:anywhere}
+.inst .srcl a{color:var(--ink)}
+.inst .mp{margin-top:6px}
+.inst .grid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.inst .want{border-top:1px solid var(--line2);padding-top:10px;font-size:14.5px}
+
+/* films (Edge Picks) */
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}
+#films:not(.has-day) .pgrid,#films:not(.has-week) .pgrid{grid-template-columns:minmax(0,640px)}
+@media(max-width:700px){.pgrid{grid-template-columns:1fr}}
+.pk{border:1px solid var(--line2);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;background:var(--surface2)}
+.pv{position:relative;display:block;width:100%;aspect-ratio:16/9;min-height:0;padding:0;margin:0;border:0;border-radius:0;background:#000;cursor:pointer;overflow:hidden}
+.pv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.9);transition:transform .35s ease,filter .35s ease}
+.pv:hover img{transform:scale(1.03);filter:brightness(1)}
+.ptag{position:absolute;left:10px;top:10px;background:var(--lav);color:#141414;font:800 12px/1 Inter,sans-serif;letter-spacing:.05em;text-transform:uppercase;border-radius:999px;padding:7px 11px;z-index:1}
+.pplay{position:absolute;left:50%;top:50%;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;background:var(--red);box-shadow:0 6px 26px rgba(0,0,0,.6)}
+.pplay::after{content:"";position:absolute;left:23px;top:18px;border-style:solid;border-width:12px 0 12px 19px;border-color:transparent transparent transparent var(--onred)}
+.pv.on{cursor:auto}
+.pframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.pbody{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px}
+.ptitle{font-size:20px}.ptitle a{color:var(--ink);text-decoration:none}.ptitle a:hover{color:var(--red)}
+.pby{margin:0;color:var(--mute);font-size:14px}.pby a{color:var(--red);font-weight:700;text-decoration:none}
+.pwhy{margin:6px 0 0;padding:2px 0 2px 12px;border-left:2px solid var(--red)}
+.pwhy p{margin:0;color:#ececec;font-size:15px;font-style:italic;line-height:1.45}
+.pwhy footer{margin-top:4px;font-size:13px;font-weight:700;color:var(--red)}
+.pwhy footer::before{content:"— "}
+.pprof{align-self:flex-start;margin-top:6px}
+.phist{margin-top:10px;font-size:14px;color:#cfcfcf}
+.phist summary{cursor:pointer;font-weight:700;color:var(--red)}
+.phist ul{list-style:none;margin:8px 0 0;padding:0}
+.phist li{padding:8px 0;border-top:1px solid var(--line)}
+.phist li a{color:var(--ink);font-weight:700;text-decoration:none}
+.phist li span{color:var(--mute);font-size:13px}
+
+/* jobs */
+.jl{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media(max-width:760px){.jl{grid-template-columns:1fr}}
+.jl a{display:flex;flex-direction:column;gap:4px;height:100%;border:1px solid var(--line2);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink);background:var(--surface2)}
+.jl a:hover{border-color:var(--red)}
+.jco{font-size:12.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
+.jt{font:800 18px/1.15 Archivo,Inter,sans-serif;font-stretch:85%}
+.jmeta{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:auto;padding-top:6px;font-size:13px;color:var(--mute)}
+.jpay{background:var(--lavtint);color:var(--lavink);border:1px solid rgba(201,194,255,.35);font-weight:700;border-radius:6px;padding:2px 7px}
+/* AIFD briefs (2026-12-13): pinned above the outside jobs, red edge = ours */
+.glbl{margin:14px 0 0;font-size:13px;color:var(--mute)}
+.glbl b{color:var(--ink);font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.bgrp .glbl{margin-top:12px}
+.bl{margin-top:8px}
+.bl a{border-color:rgba(255,64,38,.55);border-left:4px solid var(--red)}
+.bk{display:block;color:var(--red);margin-bottom:2px}
+.bgo{font-size:13.5px;font-weight:700;color:var(--red);padding-top:4px}
+.bl a:hover .bgo{text-decoration:underline}
+#jobsLbl+.jl{margin-top:8px}
+
+/* Pro deals */
+.soon{margin:12px 0 0;font-size:16px;font-weight:600;color:var(--ink);padding:12px 14px;border:1.5px dashed var(--line2);border-radius:12px}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:12px}
+.deal{border:1px solid var(--line2);border-radius:12px;padding:14px;background:var(--surface2);display:flex;flex-direction:column;gap:8px}
+.dhead{display:flex;align-items:center;gap:10px}
+.dhead img,.dl-i{width:36px;height:36px;border-radius:8px;object-fit:cover;flex:none}
+.dl-i{display:inline-flex;align-items:center;justify-content:center;background:var(--lavtint);color:var(--lavink);font-weight:800}
+.dhead b{font:800 19px/1 Archivo,Inter,sans-serif;font-stretch:85%}
+.doff{margin:0;font-size:15px}
+.dlock{margin:auto 0 0;font-size:13px;color:var(--mute)}
+.dlock a{color:var(--red);font-weight:700;text-decoration:none}
+
+/* trending on X */
+.xgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}
+@media(max-width:900px){.xgrid{grid-template-columns:1fr}}
+.xcard{display:flex;flex-direction:column;gap:4px}
+.xcard .twitter-tweet{margin:0!important}
+.xcard blockquote.twitter-tweet{border:1px solid var(--line2);border-radius:12px;padding:12px 14px;font-size:14.5px;background:var(--surface2);color:var(--ink)}
+.xcard blockquote p{margin:0 0 8px;white-space:pre-line}
+.xcard blockquote a{color:var(--mute)}
+.xlink{font-size:13px}
+
+/* producers: find */
+.findrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px}
+.findrow textarea{font-size:17px;border:2px solid #d6d6d6}
+.findrow .btn{min-height:58px;font-size:18px;padding:0 26px;align-self:stretch}
+@media(max-width:700px){.findrow{grid-template-columns:1fr}.findrow .btn{width:100%}}
+.dres{display:flex;flex-direction:column;gap:14px;margin:18px 0 8px}
+.count{font-weight:600;margin:0}
+.dband{display:flex;flex-direction:column;gap:12px;margin-top:6px}
+.dband h3{display:flex;align-items:center;gap:8px}
+.badge{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:24px;border-radius:999px;padding:0 8px;background:var(--lav);color:#141414;font:800 13px/1 Inter,sans-serif}
+.dband.free .pro{opacity:.6}
+.dband.free .pro:hover,.dband.free .pro:focus-within{opacity:1}
+.dband .more{max-width:240px;color:var(--ink)}
+.card{border:1px solid var(--line2);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:12px;background:var(--surface2)}
+.card p{margin:0}
+.brief{border:2px solid var(--red)}
+.brief .btn{max-width:340px}
+@media(max-width:560px){.brief .btn,.dband .more{max-width:none;width:100%}}
+
+/* pro cards (available now + search results) */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.pgrid2{margin-top:4px}
+.pro{border:1px solid var(--line2);border-radius:12px;padding:13px 15px;display:flex;flex-direction:column;gap:7px;background:var(--surface2)}
+.pro h3{font-size:20px}
+.pro .who{margin:-4px 0 0;color:var(--mute);font-size:13.5px}
+.pro.now{border-color:rgba(21,163,82,.55)}
+.pills{display:flex;flex-wrap:wrap;gap:6px}
+.pill{display:inline-flex;align-items:center;gap:7px;min-height:28px;border-radius:999px;padding:0 11px;font:700 13px/1 Inter,sans-serif;white-space:nowrap}
+.pill.cat{background:var(--lavtint);color:var(--lavink);border:1px solid rgba(201,194,255,.35)}
+.pill.on{background:#0b0b0b;color:#fff;border:1.5px solid var(--green);padding-left:5px}
+.pill.off{border:1.5px dashed var(--mute);color:var(--mute)}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block;border:2px solid var(--mute)}
+.lensd{width:19px;height:19px;flex:none;display:block}
+.lensd .lens{animation:lensOn 2.4s ease-in-out infinite;transform-origin:512px 512px}
+@keyframes lensOn{0%,100%{opacity:1}50%{opacity:.55}}
+@media (prefers-reduced-motion:reduce){.lensd .lens{animation:none}}
+.conf,.rate{margin:0;font-size:13px;color:var(--mute)}
+.why{margin:0;font-size:14px}
+.why b{color:var(--lav)}
+.pro .view{margin-top:auto;font-weight:700;color:var(--red);text-decoration:none}
+.pro .view:hover{text-decoration:underline}
+
+/* producers: Post a brief CTA, top of the producer view (2026-12-13) */
+.pbrief{border:1.5px solid var(--red);background:linear-gradient(180deg,rgba(255,64,38,.10),rgba(255,64,38,.03)) var(--surface)}
+.pbin{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px}
+.pbrief h2{margin:0}
+.pbrief .one{margin:6px 0 0}
+.pbgo{min-height:58px;font-size:19px;padding:0 30px}
+@media(max-width:560px){.pbgo{width:100%}}
+
+/* producers: hire through AIFD + Executive Circle */
+.hgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+@media(max-width:760px){.hgrid{grid-template-columns:1fr}}
+.ht{display:flex;flex-direction:column;gap:6px;border-radius:12px;padding:14px;background:var(--surface2);border:1px solid var(--line2)}
+.ht b{font:800 19px/1.1 Archivo,Inter,sans-serif;font-stretch:85%}
+.ht span{color:#cfcfcf;font-size:14.5px;flex:1}
+.ht .btn{align-self:flex-start;min-height:42px}
+.exec{margin-top:12px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 18px;border-radius:12px;padding:14px 16px;background:var(--lavtint);border:1px solid rgba(201,194,255,.4)}
+.exec p{margin:0;color:var(--lavink);max-width:60ch}
+.exec b{color:#fff}
+.exec .btn{border-color:var(--lav);color:var(--lavink)}
+.exec .btn:hover{background:rgba(201,194,255,.12)}
+@media(max-width:560px){.exec .btn{width:100%}}
+
+/* checked answers library: plain list + a small FILTER (looks nothing like the Ask box) */
+.filt{flex-direction:row;align-items:center;gap:10px;font-size:13px;font-weight:700;color:var(--mute);margin-bottom:8px;max-width:420px}
+.filt span{flex:none;white-space:nowrap;text-transform:uppercase;letter-spacing:.05em}
+.filt input{font-size:14px;padding:7px 10px;border:1px solid var(--line2);border-radius:8px;background:var(--bg)}
+.qa{border-top:1px solid var(--line)}
+.qa summary{cursor:pointer;list-style:none;padding:11px 0}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary h3{font:600 16px/1.4 Inter,sans-serif;letter-spacing:0;display:flex;gap:6px;text-wrap:pretty}
+.qa summary h3::before{content:"+";flex:none;width:16px;color:var(--red);font-weight:800}
+.qa[open] summary h3::before{content:"–"}
+.qa .a{padding:0 0 12px 22px;font-size:15px;color:#e4e4e4}
+.qa .a p{margin:0 0 8px}.qa .a ul{margin:0 0 8px;padding-left:20px}.qa .a li{margin:3px 0}
+.qa .src{font-size:12.5px;color:var(--mute)}.qa .src a{color:var(--mute)}
+#qmore{margin-top:12px;min-height:40px}
+
+.getlisted,.partners{margin:0;text-align:center;color:var(--mute);font-size:15px}
+.getlisted a,.partners a{color:var(--red);font-weight:700;text-decoration:none}
+.getlisted a:hover,.partners a:hover{text-decoration:underline}
+
+/* waitlist */
+.wl{border-color:var(--red)}
+.wlrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;max-width:560px}
+.wlrow input,.wlrow .btn{min-height:50px}
+@media(max-width:560px){.wlrow{grid-template-columns:1fr}}
+
+.foot{text-align:center;color:var(--mute);font-size:13px;padding:4px 16px 28px}
+.foot p{margin:0}.foot a{color:var(--ink)}
+
+/* ad rail (Alex 2026-12-13: keep, black style). Wide: 300x600 beside the top cards. Narrow: a short box in the flow. */
+.rail-box{display:flex;flex-direction:column;gap:10px;width:300px;max-width:100%;height:600px;padding:12px;border:1.5px dashed var(--red);border-radius:14px;text-decoration:none;color:#ececec;background:var(--surface)}
+.rail-box:hover{border-style:solid}
+.rail-tag{font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.rail-fill{position:relative;flex:1;min-height:0;border-radius:10px;overflow:hidden;background:#000}
+.rail-ph{display:flex;align-items:center;justify-content:center;background:#000;border:1px solid var(--hair)}
+.rail-ph span{font:900 clamp(40px,5vw,60px)/.92 Archivo,Inter,sans-serif;font-stretch:78%;text-transform:uppercase;color:#fff;text-align:left;border-left:8px solid var(--red);padding-left:14px}
+.rail-txt{display:flex;flex-direction:column;gap:6px}
+.rail-k{font:800 21px/1.1 Archivo,Inter,sans-serif;font-stretch:85%;color:#fff}
+.rail-h{font-size:14px;line-height:1.4;color:#d6d6d6}
+.rail-size{font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#8a8a8a}
+.rail-c{width:100%;margin-top:4px;font-size:15px}
+.rail-box.ad{padding:0;border-style:solid;overflow:hidden;background:#000}
+.rail-box.ad img{display:block;width:100%;height:100%;object-fit:cover}
+.rail-lbl{margin:6px 0 0;font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);text-align:right}
+@media(max-width:1099px){
+  .rail-box{width:100%;height:auto;display:grid;grid-template-columns:minmax(0,34%) minmax(0,1fr);column-gap:14px;row-gap:8px;align-items:center}
+  .rail-tag{grid-column:1/-1}
+  .rail-fill{flex:none;aspect-ratio:3/4}
+  .rail-ph span{font-size:clamp(26px,7vw,40px)}
+  .rail-box.ad{display:block}.rail-box.ad img{height:auto}
+}
+@media(max-width:420px){.rail-k{font-size:18px}.rail-h{font-size:13px}.rail-size{display:none}.rail-c{font-size:13.5px;padding:0 10px;min-height:42px}}
+/* 2026-12-14 profile rule: links inside answers + the green "Checked answer" label the Worker can now return */
+.qa .a a,.inst .a a{color:var(--red);overflow-wrap:anywhere}
+.inst .lbl.ok{align-self:flex-start;border:1.5px solid var(--green);color:#fff;background:rgba(21,163,82,.18);border-radius:999px;padding:5px 12px;font-weight:800;font-size:13px}
+
+</style></head>
+<body>
+
+<header class="stage"><div class="mast">
+  <h1 class="edge-big"><svg class="edge-lock" xmlns="http://www.w3.org/2000/svg" viewBox="90 174 1022 268" role="img" aria-hidden="true" focusable="false"><g transform="translate(96.00,179.67) scale(0.88)"><path d="M4.25,4.25 H445.46 V268.75 H4.25 Z" fill="none" stroke="#ffffff" stroke-width="8.5"/><path d="M38.5 186.5 83.07 86.5H105.92L150.64 186.5H126.35L89.78 98.21H98.92L62.21 186.5ZM60.78 165.07 66.92 147.5H118.35L124.64 165.07ZM163.92 186.5V86.5H187.07V186.5ZM213.64 186.5V86.5H289.21V105.07H236.78V186.5ZM235.07 150.07V131.5H283.07V150.07Z" fill="#ffffff"/><path d="M297.21,8.5 H441.21 V264.5 H297.21 Z" fill="#ff4026"/><path d="M319.21,86.50 H369.21 A50.00,50.00 0 0 1 369.21,186.50 H319.21 Z M396.07,136.50 A26.86,26.86 0 1 0 342.36,136.50 A26.86,26.86 0 1 0 396.07,136.50 Z" fill="#ffffff" fill-rule="evenodd"/></g><rect x="539.3" y="203.7" width="3" height="192.5" fill="#5a5a5a"/><path d="M589.19 382.98 630.80 216.53H746.69L736.95 255.48H669.21L663.22 279.43H720.32L710.76 317.66H653.67L647.07 344.03H716.27L706.53 382.98ZM758.06 385.88Q744.27 385.88 736.98 378.26Q729.69 370.64 729.12 355.52Q728.55 340.40 734.17 317.90Q739.74 295.64 747.60 281.12Q755.46 266.61 766.20 259.47Q776.93 252.33 790.24 252.33Q797.25 252.33 802.09 254.27Q806.93 256.21 809.90 259.83Q812.86 263.46 814.25 268.54H815.70L830.94 207.58H874.01L830.16 382.98H794.59L795.92 367.01H794.47Q787.64 375.96 778.66 380.92Q769.67 385.88 758.06 385.88ZM782.62 350.56Q787.46 350.56 790.87 348.02Q794.29 345.48 796.74 340.52Q799.19 335.56 800.88 328.78L805.30 311.12Q806.63 305.80 807.02 301.81Q807.42 297.82 806.57 294.91Q805.72 292.01 803.67 290.56Q801.61 289.11 797.98 289.11Q793.14 289.11 789.75 291.53Q786.37 293.95 783.89 298.54Q781.41 303.14 779.65 310.16L774.75 329.75Q773.06 336.53 773.21 341.24Q773.36 345.96 775.57 348.26Q777.78 350.56 782.62 350.56ZM859.07 433.78Q849.39 433.78 842.98 429.43Q836.57 425.07 834.15 417.82Q831.73 410.56 833.91 401.85Q836.21 392.66 843.22 385.40Q850.24 378.14 859.01 374.03Q854.17 370.16 852.45 364.47Q850.72 358.78 852.42 352.01Q854.47 343.78 861.88 336.41Q869.29 329.03 880.18 326.12Q873.95 320.08 870.92 312.33Q867.90 304.59 870.38 294.67Q874.07 279.91 883.17 270.60Q892.27 261.29 905.37 256.81Q918.46 252.33 933.95 252.33Q939.27 252.33 943.38 252.82Q947.49 253.30 950.94 254.03Q958.44 249.19 963.16 243.38Q967.88 237.58 969.93 231.29H1002.84Q999.99 242.66 995.22 249.19Q990.44 255.72 984.09 259.35Q977.74 262.98 970.05 265.64Q975.01 270.96 976.59 278.22Q978.16 285.48 976.04 293.95Q972.66 307.49 964.40 316.81Q956.14 326.12 944.74 331.08Q933.34 336.04 920.76 336.04H907.21Q901.16 336.04 897.60 337.74Q894.03 339.43 893.12 343.06Q892.27 346.45 894.60 348.26Q896.93 350.08 903.22 350.08H935.40Q954.75 350.08 961.13 361.32Q967.51 372.57 963.28 389.51Q960.14 402.09 951.97 412.01Q943.81 421.93 931.92 427.86Q920.04 433.78 906.00 433.78ZM884.89 406.93H905.46Q908.85 406.93 911.99 405.48Q915.14 404.03 917.40 401.24Q919.67 398.46 920.58 394.83Q921.97 389.27 919.25 386.12Q916.53 382.98 911.45 382.98H890.88Q886.04 382.98 881.78 386.00Q877.52 389.03 876.12 394.59Q874.73 400.16 877.39 403.54Q880.06 406.93 884.89 406.93ZM919.07 310.88Q924.63 310.88 928.38 307.01Q932.13 303.14 934.37 294.19Q936.67 285.00 934.82 281.25Q932.98 277.50 927.41 277.50Q922.09 277.50 918.25 281.25Q914.41 285.00 912.11 294.19Q910.66 300.0 910.93 303.74Q911.20 307.49 913.20 309.19Q915.20 310.88 919.07 310.88ZM1026.12 385.88Q1007.25 385.88 995.91 378.99Q984.57 372.09 981.70 357.45Q978.82 342.82 984.75 319.11Q990.68 295.40 1001.39 280.64Q1012.09 265.88 1026.61 259.11Q1041.12 252.33 1059.27 252.33Q1078.62 252.33 1089.60 258.75Q1100.58 265.16 1103.21 279.79Q1105.84 294.43 1099.67 319.11L1097.92 326.12H1026.55Q1024.01 336.28 1023.70 342.82Q1023.40 349.35 1025.85 352.62Q1028.30 355.88 1033.86 355.88Q1037.98 355.88 1041.06 354.67Q1044.15 353.46 1046.23 350.92Q1048.32 348.38 1049.95 344.75Q1051.59 341.12 1052.74 336.53H1095.07Q1091.99 348.87 1086.15 358.18Q1080.32 367.49 1071.91 373.54Q1063.50 379.59 1052.07 382.74Q1040.64 385.88 1026.12 385.88ZM1031.87 305.80H1059.21Q1060.84 299.27 1061.23 294.79Q1061.63 290.32 1060.75 287.54Q1059.87 284.75 1057.76 283.54Q1055.64 282.33 1052.01 282.33Q1047.17 282.33 1043.54 284.75Q1039.91 287.17 1037.07 292.25Q1034.23 297.33 1031.87 305.80Z" fill="#ffffff"/></svg><span class="vh">AIFD Edge</span></h1>
+  <p class="edge-by">Every day in AI filmmaking</p>
+</div>
+<nav class="views" aria-label="Choose your view"><div class="vwrap">
+  <button type="button" data-v="mk" aria-pressed="true">AI filmmakers, click here</button>
+  <button type="button" data-v="pr" aria-pressed="false">Producers, click here</button>
+</div>
+<p class="proline">AIFD Pro = AI filmmakers who pay for a directory subscription ($24/mo or $150/yr). They show first and get the perks. <a href="https://aifilmmakersdirectory.com/plans" target="_top">Upgrade to Pro →</a></p>
+</nav></header>
+
+<main class="flow">
+<!-- 2026-12-13 (Alex "Y"): producer first screen = Post a brief, front and centre. Producer view only. -->
+<section class="sec only-pr pbrief" id="postbrief" aria-label="Post a brief"><div class="pbin"><div><h2>Hiring an AI filmmaker? Post a brief</h2><p class="one">Free. AIFD reviews every brief. Only AIFD Pro filmmakers can apply.</p></div><a class="btn acc pbgo" href="https://aifilmmakersdirectory.com/pages/jobs-gigs#brief" target="_top">Post a brief →</a></div></section>
+<aside class="rail" aria-label="Advertisement"><a class="rail-box" href="https://calendar.app.google/b2cdaj8hC7pcnqw59" target="_blank" rel="noopener"><span class="rail-tag">Advertisement</span><span class="rail-fill rail-ph" aria-hidden="true"><span>Your<br>ad<br>here</span></span><span class="rail-txt"><span class="rail-k">Be the first to advertise here</span><span class="rail-h">Put your brand in front of the people hiring AI filmmakers</span><span class="rail-size">300 × 600 side rail</span><span class="btn acc rail-c">See options &amp; pricing →</span></span></a></aside>
+<section class="sec" id="news" aria-label="AIFD News"><div class="sh"><h2>AIFD News</h2><span class="tag3">Latest · <span id="newsDate">Dec 15</span></span><a class="more nall" href="https://aifilmmakersdirectory.com/pages/ai-filmmaking-news" target="_top">All news →</a></div><ul class="nl" id="newsList" data-ed="2026-12-15"><li><a href="https://aifilmmakersdirectory.com/pages/ai-filmmaking-news" target="_top">HBO Max Turkey buys three AI-made films from Spongeworthy</a></li><li><a href="https://aifilmmakersdirectory.com/pages/ai-filmmaking-news" target="_top">Kling 4.5 Preview makes 45-second clips, with a draft mode that costs a quarter as much</a></li><li><a href="https://aifilmmakersdirectory.com/pages/ai-filmmaking-news" target="_top">Gods Don’t Give Gifts heads to Canada in January. Will people pay?</a></li></ul><div class="nvid" id="newsVideo"><video class="nv" controls playsinline preload="none" poster="https://files.leadconnectorhq.com/file/6b21556e96391cdf19f5835d/aifd-news-ed-023-2026-12-15-video-red-edge-cta-poster.jpg" width="1080" height="1920" aria-label="Watch the latest AIFD News, Ed 023 · Dec 15"><source src="https://files.leadconnectorhq.com/file/6b21555f03d50ae17ea855ad/aifd-news-ed-023-2026-12-15-video-red-edge-cta.mp4" type="video/mp4"></video><div class="nvtxt"><h3 class="nvh">Watch the latest AIFD News</h3><p class="nvcap">AIFD News Ed 023 · Dec 15</p><a class="more" href="https://aifilmmakersdirectory.com/pages/ai-filmmaking-news" target="_top">Read the full edition →</a></div></div></section>
+
+<section class="sec ask" id="ask" aria-label="Ask Edge"><div class="sh"><h2>Ask Edge</h2></div>
+  <p class="one only-mk">Answers in seconds, sources shown, from what the leading AI filmmakers do.</p>
+  <p class="one only-pr">Cost, rights, timelines. Answers in seconds, sources shown.</p>
+  <form class="askform" id="askForm" novalidate>
+    <label class="vh" for="aq">Your question</label>
+    <textarea id="aq" rows="3" maxlength="1000" required placeholder="Ask anything about AI filmmaking… e.g. How do I keep my character’s face the same in every shot?" data-mk="Ask anything about AI filmmaking… e.g. How do I keep my character’s face the same in every shot?" data-pr="Ask anything about AI filmmaking… e.g. What should a 30-second AI ad cost?"></textarea>
+    <div class="askrow2">
+      <input id="aemail" type="email" autocomplete="email" required maxlength="200" aria-label="Your email" placeholder="Your email">
+      <button type="submit" class="btn acc" id="asend">Ask →</button>
+    </div>
+  </form>
+  <p class="err" id="aerr" hidden></p>
+  <p class="ok" id="aok" hidden></p>
+  <p class="fine">AI-written, so check the sources. Your email is only used if AIFD follows up on your question.</p>
+  <div class="inst" id="inst" aria-live="polite" hidden>
+    <p class="busy" id="instBusy" hidden>Reading Edge, AIFD profiles and the web…</p>
+    <div id="instOut" hidden></div>
+  </div>
+</section>
+
+<section class="sec has-day has-week" id="films" aria-label="Films"><div class="sh"><h2>Films to watch</h2></div><div class="pgrid" id="pickGrid"><article class="pk pk-day" data-kind="day"><button type="button" class="pv" data-platform="youtube" data-id="IIiAkVD38hA" data-h="" aria-label="Play ANTHROPY | AI Short Film | Higgsfield Talent Contest"><img src="https://i.ytimg.com/vi/IIiAkVD38hA/maxresdefault.jpg" alt="" loading="lazy" decoding="async"><span class="ptag">Film of the day</span><span class="pplay" aria-hidden="true"></span></button><div class="pbody"><h3 class="ptitle"><a href="https://www.youtube.com/watch?v=IIiAkVD38hA" target="_blank" rel="noopener">ANTHROPY | AI Short Film | Higgsfield Talent Contest</a></h3><p class="pby">by kasheev · <span class="pdate">Dec 13</span></p><blockquote class="pwhy"><p>“The $200K winner of Higgsfield&#x27;s Talent Contest: a mother builds a VR device so her daughter will need her less. 7 minutes that show how far AI storytelling has come.”</p><footer>Alex Vachon</footer></blockquote></div></article><article class="pk pk-week" data-kind="week"><button type="button" class="pv" data-platform="youtube" data-id="exyZa7nbmjQ" data-h="" aria-label="Play The Seventh"><img src="https://i.ytimg.com/vi/exyZa7nbmjQ/maxresdefault.jpg" alt="" loading="lazy" decoding="async"><span class="ptag">Film of the week · AIFD member</span><span class="pplay" aria-hidden="true"></span></button><div class="pbody"><h3 class="ptitle"><a href="https://www.youtube.com/watch?v=exyZa7nbmjQ" target="_blank" rel="noopener">The Seventh</a></h3><p class="pby">by <a href="https://www.youtube.com/@A2ZAiSTATION" target="_blank" rel="noopener">Aya Alqaderi</a> · <span class="pdate">Dec 16</span></p><blockquote class="pwhy"><p>“THE SEVENTH hooks you in the first seconds and pulls you into a world full of mystery and magic, where the stories of several generations wind around each other. Aya speaks real film language: breathtaking wide shots, punctuated by extreme close-ups. And because the story moves through a whole family, you get attached to these people. You care what happens to them.”</p><footer>Alex Vachon</footer></blockquote><a class="more pprof" href="https://aifilmmakersdirectory.com/detail-page/aya-alqaderi-a2z-world" target="_top">See their AIFD profile →</a></div></article></div><p class="fine">Picked for the work, not for membership.</p><details class="phist" id="pickHist" hidden><summary>Past picks</summary><ul id="pickHistList"></ul></details></section>
+<section class="sec only-mk" id="jobs" aria-label="Top jobs"><div class="sh"><h2>Top jobs this week</h2><span class="tag3" id="jobsWeek">Week of Dec 16</span><a class="more" href="https://aifilmmakersdirectory.com/pages/jobs-gigs" target="_top">All jobs &amp; gigs →</a></div><div class="bgrp" id="briefGroup"><p class="glbl"><b>AIFD briefs</b> · Pro only · posted on AIFD, reviewed by us</p><ul class="jl bl" id="briefList"><li><a href="https://aifilmmakersdirectory.com/pages/jobs-gigs#briefs" target="_top"><span class="jco"><span class="bk">AIFD brief #001</span>New Delphi Media</span><span class="jt">Promo video for a new comic book universe</span><span class="jmeta"><span class="jpay">$450 - $600</span><span>Deadline Dec 20</span></span><span class="bgo">Apply with your Pro profile →</span></a></li><li><a href="https://aifilmmakersdirectory.com/pages/jobs-gigs#briefs" target="_top"><span class="jco"><span class="bk">AIFD brief #002</span>IGM Media</span><span class="jt">Gen AI and hybrid AI entertainment projects</span><span class="jmeta"><span class="jpay">$10,000+</span><span>Deadline flexible</span></span><span class="bgo">Apply with your Pro profile →</span></a></li><li><a href="https://aifilmmakersdirectory.com/pages/jobs-gigs#briefs" target="_top"><span class="jco"><span class="bk">AIFD brief #003</span>Storyforge Imaginarium</span><span class="jt">AI filmmaker for a photoreal feature film</span><span class="jmeta"><span class="jpay">Rate: you quote</span><span>Apply by Jan 10, 2027</span></span><span class="bgo">Apply with your Pro profile →</span></a></li></ul></div><p class="glbl" id="jobsLbl"><b>Outside jobs</b> · open to everyone</p><ul class="jl" id="jobList"><li><a href="https://www.linkedin.com/feed/update/urn:li:groupPost:9893939-7538834455508197376/" target="_blank" rel="noopener"><span class="jco">WEMADE PLAY</span><span class="jt">AI Video Editor (Mobile Game)</span><span class="jmeta"><span class="jpay">VND 14M - 18M / month (Specialist), VND 20M - 24M (Senior)</span><span>Remote, Korea hours (posted for Vietnam-based workers, pay in VND)</span></span></a></li><li><a href="https://www.linkedin.com/posts/ai-filmmaking-mise-en-sc%C3%A8ne-share-7535821512981889039-ein4/" target="_blank" rel="noopener"><span class="jco">Mise Creative</span><span class="jt">Generative Artist</span><span class="jmeta"><span class="jpay">$70 - $90 / hour</span><span>Remote, US or European time zones</span></span></a></li><li><a href="https://www.linkedin.com/posts/dante-nguyen-editor_hiring-ai-ugc-video-editor-remote-pay-share-7535707470665752576-BTwn/" target="_blank" rel="noopener"><span class="jco">Carpe Diem</span><span class="jt">AI UGC Video Editor</span><span class="jmeta"><span class="jpay">$1,500 / month retainer</span><span>Remote</span></span></a></li></ul></section>
+<section class="sec only-mk" id="deals" aria-label="Pro deals"><div class="sh"><h2>Pro deals</h2><span class="tag3">AIFD Pro only</span></div><p class="soon">Pro deals from our tool partners are coming. Pro members get them first, by email.</p><p class="fine">Pro member? Your codes come by email. Not Pro yet? <a href="https://aifilmmakersdirectory.com/plans" target="_top">Upgrade to Pro →</a></p></section>
+<section class="sec only-mk" id="trending" aria-label="Trending on X" hidden><div class="sh"><h2>Trending on X</h2></div><p class="one">Today’s AI filmmaking posts worth your time.</p><div class="xgrid" id="xGrid"></div><p class="fine">Posts from X load X’s own scripts, which can set X cookies.</p></section>
+
+<section class="sec only-pr" id="door-hire" aria-label="Find an AI filmmaker"><div class="sh"><h2>Find an AI filmmaker</h2></div>
+  <p class="one">Describe the job or paste the job post. We search all 270 AIFD profiles.</p>
+  <form class="findrow dsearch" id="dsearch" novalidate>
+    <textarea id="dq" rows="3" maxlength="3000" aria-label="What do you need made?" placeholder="e.g. 30-second UGC ads for a skincare brand, English and Spanish, around $1,500"></textarea>
+    <button type="submit" class="btn acc" id="dgo">Search →</button>
+  </form>
+  <p class="err" id="derr" hidden></p>
+  <p class="fine">Order: Pros on Edge first, then other Pro members, then free members. By membership, never by quality.</p>
+  <div id="dres" class="dres" hidden aria-live="polite">
+    <p class="count" id="dcount"></p>
+    <p class="fine" id="dnote" hidden></p>
+    <section class="dband" id="b1" hidden><h3>On Edge · Pro <span class="badge n"></span></h3><div class="grid"></div><button type="button" class="btn ghost more" hidden></button></section>
+    <p class="fine" id="b1empty" hidden>No Edge Pro lists this on their profile yet.</p>
+    <section class="dband" id="b2" hidden><h3>Other Pro members <span class="badge n"></span></h3><div class="grid"></div><button type="button" class="btn ghost more" hidden></button></section>
+    <section class="dband free" id="b3" hidden><h3>Free members <span class="badge n"></span></h3><div class="grid"></div><button type="button" class="btn ghost more" hidden></button></section>
+    <form class="card brief" id="briefForm" novalidate>
+      <h3>Want them to come to you? Post a brief</h3>
+      <p>Free. AIFD reviews every brief, then Pro AI filmmakers apply with their profiles.</p>
+      <label>What do you need made?<textarea id="bq" rows="3" maxlength="3000"></textarea></label>
+      <div class="row2">
+        <label><span>Budget <small>optional</small></span><select id="bbudget"><option value="">Not sure yet</option><option>Up to $500</option><option>$500 - $2,000</option><option>$2,000 - $5,000</option><option>$5,000 - $10,000</option><option>$10,000+</option></select></label>
+        <label><span>Deadline <small>optional</small></span><input id="bdead" class="txt" placeholder="e.g. Jan 15"></label>
+      </div>
+      <label><span>Company or project <small>optional</small></span><input id="bco" class="txt" autocomplete="organization"></label>
+      <div class="row2">
+        <label>First name<input id="bfirst" class="txt" autocomplete="given-name"></label>
+        <label>Last name<input id="blast" class="txt" autocomplete="family-name"></label>
+      </div>
+      <label><span>Email <small>never shown publicly</small></span><input id="bemail" class="txt" type="email" autocomplete="email"></label>
+      <button type="submit" class="btn acc" id="bsend">Post my brief</button>
+      <p class="err" id="berr" hidden></p>
+      <p class="ok" id="bok" hidden>Got it. We'll review your brief and email you when it's live.</p>
+    </form>
+  </div>
+</section>
+
+<section class="sec only-pr" id="pros" aria-label="AIFD Pro filmmakers available now"><div class="sh"><h2>AIFD Pro filmmakers available now</h2><a class="more" href="https://aifilmmakersdirectory.com/featured-listing" target="_top">All Pros →</a></div>
+  <p class="one">Green = they told us they’re taking work now. Updated Dec 13, 2026.</p>
+  <div class="grid pgrid2"><article class="pro now"><h3>Alex Lang</h3><p class="who">Alex Lang Media</p><div class="pills"><span class="pill on"><svg class="lensd" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="200" fill="#ff4026"/><path d="M256 256H512A256 256 0 0 1 512 768H256Z" fill="#fff"/><circle class="lens" cx="512" cy="512" r="137.5" fill="#15a352"/></svg>Available now</span><span class="pill cat">Short-Form Videos</span></div><p class="conf">Said available on the AIFCA post, Wed Dec 9, 2026</p><p class="rate">From $5,000+</p><a class="view" href="https://aifilmmakersdirectory.com/detail-page/alex-lang-media" target="_top">See profile →</a></article><article class="pro now"><h3>Aya Alqaderi</h3><p class="who">A2Z World</p><div class="pills"><span class="pill on"><svg class="lensd" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="200" fill="#ff4026"/><path d="M256 256H512A256 256 0 0 1 512 768H256Z" fill="#fff"/><circle class="lens" cx="512" cy="512" r="137.5" fill="#15a352"/></svg>Available now</span><span class="pill cat">Commercials</span><span class="pill cat">Animation</span></div><p class="conf">Confirmed available by AIFD in person, Tue Dec 8, 2026</p><p class="rate">From $500+</p><a class="view" href="https://aifilmmakersdirectory.com/detail-page/aya-alqaderi-a2z-world" target="_top">See profile →</a></article><article class="pro now"><h3>Gabriel Brien</h3><p class="who">Crimson Spark Agency</p><div class="pills"><span class="pill on"><svg class="lensd" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="200" fill="#ff4026"/><path d="M256 256H512A256 256 0 0 1 512 768H256Z" fill="#fff"/><circle class="lens" cx="512" cy="512" r="137.5" fill="#15a352"/></svg>Available now</span><span class="pill cat">Microdramas</span><span class="pill cat">Commercials</span></div><p class="conf">Said available on the AIFCA post, Tue Dec 8, 2026</p><p class="rate">From $500+</p><a class="view" href="https://aifilmmakersdirectory.com/detail-page/gabriel-brien-crimson-spark-agency" target="_top">See profile →</a></article><article class="pro now"><h3>Jeff Richter</h3><p class="who">Beautiful Pictures Inc.</p><div class="pills"><span class="pill on"><svg class="lensd" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="200" fill="#ff4026"/><path d="M256 256H512A256 256 0 0 1 512 768H256Z" fill="#fff"/><circle class="lens" cx="512" cy="512" r="137.5" fill="#15a352"/></svg>Available now</span><span class="pill cat">Microdramas</span></div><p class="conf">Told Alex he is available now, Dec 12-13, 2026</p><p class="rate">No rate on profile</p><a class="view" href="https://aifilmmakersdirectory.com/detail-page/jeff-richter-beautiful-pictures-inc-" target="_top">See profile →</a></article><article class="pro now"><h3>Nicholas Penrake</h3><p class="who">Not So Artificial</p><div class="pills"><span class="pill on"><svg class="lensd" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="200" fill="#ff4026"/><path d="M256 256H512A256 256 0 0 1 512 768H256Z" fill="#fff"/><circle class="lens" cx="512" cy="512" r="137.5" fill="#15a352"/></svg>Available now</span><span class="pill cat">Long Form</span></div><p class="conf">Said available on the AIFCA post, Dec 9, 2026</p><p class="rate">From $2,000+</p><a class="view" href="https://aifilmmakersdirectory.com/detail-page/nicholas-penrake-not-so-artificial-ai-filmmaker-london" target="_top">See profile →</a></article><article class="pro now"><h3>Steve Tapia</h3><p class="who">Pixel Storm Media</p><div class="pills"><span class="pill on"><svg class="lensd" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="200" fill="#ff4026"/><path d="M256 256H512A256 256 0 0 1 512 768H256Z" fill="#fff"/><circle class="lens" cx="512" cy="512" r="137.5" fill="#15a352"/></svg>Available now</span><span class="pill cat">Commercials</span><span class="pill cat">Previs &amp; concept</span></div><p class="conf">Told Alex he is available now, Dec 12-13, 2026</p><p class="rate">From $500+</p><a class="view" href="https://aifilmmakersdirectory.com/detail-page/steve-tapia-pixel-storm-ai" target="_top">See profile →</a></article></div>
+  <p class="fine">Listed A to Z. We don’t rank or recommend anyone: you choose.</p>
+</section>
+
+<section class="sec only-pr" id="hire" aria-label="Hire through AIFD"><div class="sh"><h2>Hire through AIFD</h2></div>
+  <div class="hgrid">
+    <div class="ht"><b>Post a brief</b><span>Free. Only AIFD Pro filmmakers can apply.</span><a class="btn acc" href="https://aifilmmakersdirectory.com/pages/jobs-gigs#brief" target="_top">Post a brief →</a></div>
+    <div class="ht"><b>Search every profile</b><span>Paste your job post, see who does that work.</span><a class="more" href="#door-hire" data-go="door-hire">Search ↑</a></div>
+    <div class="ht"><b>Straight answers</b><span>What AI video costs, and the rights to ask for.</span><a class="more" href="#library" data-go="library">Checked answers ↓</a></div>
+  </div>
+  <div class="exec"><p><b>Studio or producer?</b> Apply to join the AIFD Executive Circle, a free networking meeting for studios and producers. AIFD reviews every application.</p><a class="btn ghost" href="https://aifilmmakersdirectory.com/pages/executive-circle" target="_top">Apply to the Executive Circle →</a></div>
+</section>
+
+<section class="sec lib" id="library" aria-label="Checked answers"><div class="sh"><h2>Checked answers library</h2></div>
+  <p class="one">Questions AIFD has already answered and checked, with sources.</p>
+  <label class="filt"><span>Filter this list</span><input type="text" id="qs" placeholder="cost, rights, music…" aria-label="Filter the checked answers"></label>
+  <div id="qa"><details class="qa" id="qa-cost" data-door="hire"><summary><h3>What does an AI video project cost?</h3></summary><div class="a"><p>Two briefs posted by employers on the AIFD Jobs &amp; Gigs page (approved Nov 20, 2026):</p><ul><li>New Delphi Media: one 30 to 60 second AI promo video for social, budget $450 - $600, deadline Dec 20.</li><li>IGM Media: generative and hybrid (live action plus AI) entertainment projects, budget $10,000+, deadline flexible.</li></ul><p>The AIFD brief form offers these budget bands: Under $500, $500 - $2,000, $2,000 - $10,000, $10,000+, Salary / hourly (role), Not sure yet. Two briefs are a small sample, not a market rate.</p><p class="src">Sources: <a href="https://aifilmmakersdirectory.com/pages/jobs-gigs" target="_blank" rel="noopener">AIFD Jobs &amp; Gigs, open briefs</a><br>Briefs approved Nov 20, 2026</p></div></details><details class="qa" id="qa-rates" data-door="hire"><summary><h3>What do AI filmmakers charge? Starting rates on AIFD profiles</h3></summary><div class="a"><p>Some Pro AI filmmakers state a starting rate on their AIFD profile:</p><ul><li>Benjamin Berjon (AI Films): Starting rate: under $500.</li><li>Gabriel Brien (Crimson Spark Agency): Starting rate: $500+.</li><li>Vikrant Dubey (AI Film Production): Starting rate: $2,000+.</li><li>Aya Alqaderi (A2Z World): projects start from $500 for 30 seconds. The final quote depends on the concept, the level of detail, production time, voiceover, and which AI models the project needs.</li></ul><p>The other Pros on Edge do not state a rate on their profile. A starting rate is not a quote: ask for one through a brief.</p><p class="src">Sources: <a href="https://aifilmmakersdirectory.com/detail-page/vikrant-dubey-ai-film-production" target="_blank" rel="noopener">AIFD profiles (Berjon, Brien, Dubey as read Oct 29, 2026)</a> · <a href="https://aifilmmakersdirectory.com/detail-page/aya-alqaderi-a2z-world" target="_blank" rel="noopener">Aya Alqaderi, AIFD profile (read Dec 8, 2026)</a><br>Profiles read Oct 29 and Dec 8, 2026</p></div></details><details class="qa" id="qa-salaries" data-door="hire"><summary><h3>What do staff AI video roles pay?</h3></summary><div class="a"><p>Pay stated in job posts on the AIFD Gig Board, week of Dec 2, 2026:</p><ul><li>Whiskey Library, AI Video Editor, Direct Response Ads: $800 - $1,200 / month + bonus.</li><li>Designity, AI-Enabled Creative Director (US-based): $90K - $110K.</li><li>Fox Entertainment (FoxNXT), AI Supervisor, Scripted: $114K - $150K.</li><li>Cineflix, AI Artist, AI Production Unit: CAD 90,000 - 110,000 / year.</li></ul><p>These are salaries for staff roles, not project fees.</p><p class="src">Sources: <a href="https://jobs.ashbyhq.com/whiskeylibrary/8db268bb-16a7-4188-ba6d-b757349a8c5e" target="_blank" rel="noopener">Whiskey Library (Ashby)</a> · <a href="https://www.linkedin.com/jobs/view/4494548956" target="_blank" rel="noopener">Designity (LinkedIn)</a> · <a href="https://www.linkedin.com/jobs/view/4473068103" target="_blank" rel="noopener">Fox Entertainment (LinkedIn)</a> · <a href="https://cineflix.bamboohr.com/careers/106" target="_blank" rel="noopener">Cineflix (BambooHR)</a><br>Job posts, week of Dec 2, 2026</p></div></details><details class="qa" id="qa-generation-cost" data-door="hire"><summary><h3>What does AI generation itself cost, and why do quotes change?</h3></summary><div class="a"><p>HappyWan on fal: $0.10 a second at 720p, $0.20 at 1080p (standard tier), 50% off until Dec 14, 00:00 UTC.</p><p>Google Flow retired Veo 3.1 Fast and Quality. Workflows built on them need a re-test and a new quote.</p><p>Model prices and availability change week to week, so a quote is tied to the models it was priced on.</p><p class="src">Sources: <a href="https://fal.ai/models/alibaba/happy-wan/text-to-video" target="_blank" rel="noopener">fal, HappyWan pricing</a> · <a href="https://support.google.com/flow/answer/16526234" target="_blank" rel="noopener">Google Flow help, Dec 5</a><br>Prices as published Dec 7-9, 2026</p></div></details><details class="qa" id="qa-rights" data-door="hire"><summary><h3>What rights and paperwork should I ask for before I sign?</h3></summary><div class="a"><p>Acquirers ask for documentation: the tools used, how much of the work they did, the tool licence agreements, and the human contribution at each stage.</p><p>The US Copyright Office requires human authorship to be shown and AI content to be disclosed.</p><p>E&amp;O insurance depends on a chain-of-title review. Some insurers added generative-AI exclusions from January 2026; a law firm says they are not yet universal.</p><p>Instagram and Facebook can stop recommending realistic AI content that carries no AI label. Label AI people in client ads.</p><p>This is not legal advice. For anything you sign, check with an entertainment attorney.</p><p class="src">Sources: <a href="https://www.troutman.com/insights/who-owns-creativity-ai-in-entertainment/" target="_blank" rel="noopener">Troutman Pepper Locke, AI in entertainment</a> · <a href="https://variety.com/vip/copyrighting-ai-assisted-films-and-tv-getting-complicated-1236384866/" target="_blank" rel="noopener">Variety, copyrighting AI-assisted works</a> · <a href="https://www.lathropgpm.com/insights/the-ai-coverage-gap-what-new-insurance-exclusions-mean-for-your-business/" target="_blank" rel="noopener">Lathrop GPM, AI coverage exclusions</a> · <a href="https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/" target="_blank" rel="noopener">TechCrunch, Dec 2</a><br>Sources dated up to Dec 2, 2026</p></div></details><details class="qa" id="qa-turnaround" data-door="hire"><summary><h3>How long does an AI video take to make?</h3></summary><div class="a"><p>Edge has no sourced turnaround times yet. The briefs posted on AIFD so far state deadlines (Dec 20; flexible), not how long the work took. Ask for a schedule in the quote, and put your deadline in the brief.</p><p class="src">Sources: <a href="https://aifilmmakersdirectory.com/pages/jobs-gigs" target="_blank" rel="noopener">AIFD Jobs &amp; Gigs, open briefs</a><br>Not covered yet</p></div></details><details class="qa" id="qa-consistency" data-door="make"><summary><h3>My character keeps changing face between shots. How do I fix that?</h3></summary><div class="a"><p>Fix it before you generate. As Josh Daws put it: &quot;Most AI consistency problems are actually pre-production problems.&quot; Four creators who don&#x27;t know each other landed on the same fix: build the &quot;bible&quot; before the first video shot.</p><ul><li>Character sheets, plural, at 4K (Josh Daws): a full turnaround (front, side, back) generated at native 4K, a wardrobe detail sheet, a neutral-face expression sheet, and weather and lighting sheets if the story changes them.</li><li>A &quot;map&quot; for every hero prop, too (Ivanna): if an object matters to the story, it gets a sheet, on the same grey studio backdrop as the character.</li><li>Name your references inside the prompt: @Image1 is the heroine, @Image2 is her umbrella. The model can&#x27;t keep something consistent if it doesn&#x27;t know which picture is which.</li><li>One board per shot (Dan Kuda): each shot gets its own reference frame: framing, set, who&#x27;s where.</li><li>Lock the voice-over before any video: timing comes from the voice. Build the shots to it.</li><li>Check sheet before the expensive render (from Hamza Khalid&#x27;s Claude Code shorts prompt): one still per shot on a single page, circle anything that drifted, fix only that, then render.</li></ul><p>Not tested by AIFD yet: these are four creators&#x27; methods, credited.</p><p class="src">Sources: <a href="https://youtube.com/shorts/XoNrZMPo9eo" target="_blank" rel="noopener">Josh Daws, YouTube Short</a> · <a href="https://youtube.com/watch?v=QE9FemXDOP0" target="_blank" rel="noopener">Dan Kuda, YouTube</a> · <a href="https://youtube.com/watch?v=8oB9sf1SKhs" target="_blank" rel="noopener">ElevenLabs, YouTube</a><br>Edge Drop #1, Dec 6, 2026</p></div></details><details class="qa" id="qa-arabic-lipsync" data-door="make"><summary><h3>Which AI models handle Arabic lip sync and Arabic dialogue with proper pronunciation?</h3></summary><div class="a"><p>Short version: make the Arabic voice first, then lip-sync the face to it. Most video models that generate their own audio don&#x27;t list Arabic yet.</p><p>The voice:</p><ul><li>ElevenLabs lists Arabic on all its current speech models (v4, v3, Multilingual v2, Flash v2.5). Multilingual v2 names Saudi and UAE Arabic. Its voice library has Egyptian-accent voices.</li><li>An outside check: a March 2026 research paper scored ElevenLabs v3 on 7 kinds of Arabic. It sounded natural in all of them. Dialect accuracy was best on Egyptian, MSA and Emirati, and weakest on Moroccan and Saudi. The authors were comparing it to their own model.</li><li>That model, Habibi, is free and open: 12+ dialects, no diacritics needed. It&#x27;s a research tool, not an app.</li><li>Gulf specialists exist: Munsit Emirati (CNTXT AI) and Faseeh (Actualize: Emirati, Najdi, Hijazi, Kuwaiti, Omani, Qatari). Both are built for businesses. The quality claims are their own.</li></ul><p>The lip sync:</p><ul><li>Lip-sync tools that follow the audio you upload work in any language, Arabic included, as their makers describe them: Higgsfield Lipsync Studio, sync.so (lipsync-2-pro) and Kling&#x27;s Lip Sync tool. No side-by-side Arabic test was found.</li><li>Already have a finished English video? HeyGen dubs it into Arabic with lip sync and a clone of the speaker&#x27;s voice. You pick MSA, or a Gulf, Egyptian or Levantine voice (HeyGen&#x27;s own page).</li></ul><p>Video models that speak for themselves:</p><ul><li>Seedance 2.5: Arabic is on a language list from an independent site, not from ByteDance. One review (Sep 2026) found the Arabic voice good but the mouth movement the weakest of every language it tried, and advised silent video plus a separate lip-sync. It didn&#x27;t publish how it tested.</li><li>Kling 3.0 speaks Chinese, English, Japanese, Korean and Spanish. Kling 4.0 speaks &quot;more than ten&quot; languages. Arabic isn&#x27;t confirmed on either.</li><li>Veo 3.1: Google lists English as its prompt language. Gemini Omni Flash publishes no language list. No Arabic evidence for either.</li></ul><p>Before you generate:</p><ul><li>Pick the dialect before you write, and name it in the prompt: &quot;Gulf Arabic, Emirati accent&quot;, not just &quot;Arabic&quot;. A Seedance 2.5 guide says naming the accent works better than the bare language.</li><li>Add tashkeel to any word that can be read two ways. Research shows missing diacritics cause mispronunciation. This is common practice, not a documented ElevenLabs feature.</li><li>Have a native speaker of that dialect listen before you deliver.</li></ul><p>Not tested by AIFD yet. Vendor pages say what&#x27;s supported. Only a listen tells you if it sounds right.</p><p class="src">Sources: <a href="https://elevenlabs.io/docs/overview/models" target="_blank" rel="noopener">ElevenLabs, Models overview</a> · <a href="https://elevenlabs.io/blog/egyptian-accent-text-to-speech" target="_blank" rel="noopener">ElevenLabs, Egyptian accent TTS (Nov 3, 2026)</a> · <a href="https://arxiv.org/html/2601.13802v2" target="_blank" rel="noopener">Habibi paper, arXiv (Mar 31, 2026)</a> · <a href="https://www.zawya.com/en/press-release/companies-news/cntxt-ai-introduces-munsit-emirati-tts-the-most-accurate-native-emirati-voice-model-setting-a-new-benchmark-for-arabic-speech-pnmmy6pt" target="_blank" rel="noopener">CNTXT AI, Munsit Emirati (2026)</a> · <a href="https://gulfnews.com/business/corporate-news/actualize-launches-faseeh-the-first-human-like-arabic-voice-for-the-gcc-1.500357817" target="_blank" rel="noopener">Gulf News, Faseeh (Nov 24, 2025)</a> · <a href="https://higgsfield.ai/blog/10-best-ai-lip-sync-tools-for-any-language-2026" target="_blank" rel="noopener">Higgsfield, lip sync tools for any language (Nov 26, 2026)</a> · <a href="https://sync.so/docs/" target="_blank" rel="noopener">sync.so docs</a> · <a href="https://kling.ai/feature/dubbing-ai" target="_blank" rel="noopener">Kling, Native Audio and Lip Sync</a> · <a href="https://www.heygen.com/translate/english-to-arabic" target="_blank" rel="noopener">HeyGen, English to Arabic</a> · <a href="https://www.seedance.tv/blog/seedance-2-5-supported-languages" target="_blank" rel="noopener">Seedance.tv (independent), Seedance 2.5 languages (Aug 28, 2026)</a> · <a href="https://runware.ai/docs/models/bytedance-seedance-2-5/guides/multilingual" target="_blank" rel="noopener">Runware, Seedance 2.5 multilingual guide</a> · <a href="https://blog.picassoia.com/seedance-2-5-uncensored-multilingual-audio" target="_blank" rel="noopener">PicassoIA, Seedance 2.5 audio review (Sep 1, 2026)</a> · <a href="https://the-decoder.com/kling-ai-drops-version-4-0-with-stereo-audio-multilingual-lip-sync-and-a-lighter-flash-variant/" target="_blank" rel="noopener">The Decoder, Kling 4.0 (Oct 19, 2026)</a> · <a href="https://docs.cloud.google.com/vertex-ai/generative-ai/docs/models/veo/3-1-generate" target="_blank" rel="noopener">Google Cloud, Veo 3.1</a> · <a href="https://aistudio.google.com/docs/models/gemini-omni-flash" target="_blank" rel="noopener">Google AI Studio, Gemini Omni Flash (Nov 2026)</a> · <a href="https://arxiv.org/html/2603.01622v1" target="_blank" rel="noopener">QCRI, diacritics and Arabic TTS, arXiv (Mar 2026)</a> · <a href="https://arxiv.org/html/2505.20506v1" target="_blank" rel="noopener">Missing diacritics in Arabic TTS, arXiv (2025)</a><br>Checked Dec 10, 2026</p></div></details><details class="qa" id="qa-ai-music-timeline" data-door="make"><summary><h3>How can I get an AI music tool to change its mood and rhythm at the exact moments I need, like a film score?</h3></summary><div class="a"><p>Short version: don&#x27;t ask for one song. Score it in sections that match your cut. ElevenLabs Music lets you type the length of each section. With the other tools, you make each mood separately and join them in the edit.</p><p>The tool that takes timings: ElevenLabs Music</p><ul><li>A &quot;composition plan&quot; breaks the track into up to 30 sections. Each one has its own length (3 seconds to 2 minutes), its own styles to include and avoid, and its own lyrics (ElevenLabs docs).</li><li>Example: 0:00-0:20 &quot;calm eerie horror ambience, low drones, sparse&quot;; 0:20-0:58 &quot;building suspense, pulsing low strings, heartbeat percussion&quot;; 0:58-end &quot;fast intense thriller chase, driving percussion, staccato strings, brass hits&quot;.</li><li>Write the styles in English. Lyrics can be in any language, Arabic included (ElevenLabs docs).</li><li>In the web app you can add a section, drag it longer, and set its styles. You can also regenerate one section and keep the rest (ElevenLabs help center).</li><li>The docs don&#x27;t promise the change lands on the exact frame. Check where it lands and nudge it in the edit.</li></ul><p>Suno:</p><ul><li>You can&#x27;t type timestamps. You control structure instead. In the Song Editor you can add a section with a set number of beats, replace one section with a prompt (&quot;make this darker&quot;), extend, crop, and get stems (Suno help).</li><li>Beats into seconds: at 120 BPM, one beat is half a second, so 0:58 is about beat 116. That&#x27;s plain arithmetic, not a Suno feature.</li><li>Suno v6 (Sep 9, 2026) accepts a video as input. Suno doesn&#x27;t say the music follows your cuts.</li></ul><p>Others:</p><ul><li>Adobe Firefly Generate Soundtrack: upload your video and the music matches its length, with a prompt suggested from the video. Adobe doesn&#x27;t say it changes mood at set times.</li><li>Udio: downloads have been off since Oct 30, 2025, after its Universal deal. You can&#x27;t take a track out for a film.</li></ul><p>How real scores do it (common practice):</p><ul><li>Cut the film first, or near enough. Write a cue list: time + what changes (&quot;0:05 eerie in&quot;, &quot;0:58 chase hit&quot;).</li><li>One cue per mood, not one song. Make each a bit longer than the scene.</li><li>Join them in the edit. Hide the switch under a hard cut, a sound effect, or a riser into a hit at 0:58.</li><li>Fine-tune the length: DaVinci Resolve Studio can put markers on the beats (AI Detect Music Beats), and Premiere&#x27;s Remix re-edits a track to the length you set.</li></ul><p>Not tested by AIFD yet. The timing controls are documented. How tight they land on picture is something to check on your own cut.</p><p class="src">Sources: <a href="https://elevenlabs.io/docs/eleven-api/guides/how-to/music/composition-plans" target="_blank" rel="noopener">ElevenLabs, Composition plans</a> · <a href="https://elevenlabs.io/docs/overview/capabilities/music" target="_blank" rel="noopener">ElevenLabs, Music overview</a> · <a href="https://elevenlabs.io/docs/help-center/product/core-capabilities/music/how-can-i-edit-my-track-add-or-remove-sections-or-change-the-style-of-a-specific-part-in-eleven-music" target="_blank" rel="noopener">ElevenLabs help, editing sections</a> · <a href="https://elevenlabs.io/docs/eleven-api/guides/how-to/music/inpainting" target="_blank" rel="noopener">ElevenLabs, Music inpainting</a> · <a href="https://help.suno.com/en/articles/6141505" target="_blank" rel="noopener">Suno help, Song Editor</a> · <a href="https://suno.com/release-notes/introducing-v6" target="_blank" rel="noopener">Suno, Introducing v6 (Sep 9, 2026)</a> · <a href="https://helpx.adobe.com/firefly/web/work-with-audio-and-video/work-with-audio/generate-soundtrack-for-an-uploaded-video.html" target="_blank" rel="noopener">Adobe, Firefly soundtrack for a video</a> · <a href="https://www.digitalmusicnews.com/2025/10/31/udio-downloads-disabled-umg-deal/" target="_blank" rel="noopener">Digital Music News, Udio downloads off (Oct 31, 2025)</a> · <a href="https://nofilmschool.com/davinci-resolve-20-0-1-update" target="_blank" rel="noopener">No Film School, Resolve 20 beat markers (2025)</a> · <a href="https://helpx.adobe.com/premiere-pro/using/video/remix-audio-in-premiere-pro-video.html" target="_blank" rel="noopener">Adobe, Remix in Premiere Pro</a><br>Checked Dec 10, 2026</p></div></details><details class="qa" id="qa-music-or-picture-first" data-door="make"><summary><h3>When I have a full soundtrack or song for my film, should I cut to the music, or edit first and match the music after?</h3></summary><div class="a"><p>Short version: it depends on what leads. If the song IS the structure (music video, montage, most ads built on one track), music first. If the story leads (drama, short film), cut picture first and fit or score the music after. Both are standard.</p><p>Picture first: the film and TV norm</p><ul><li>The editor cuts with temporary music. When the cut is near final, the director and composer sit down for a &quot;spotting session&quot;: they go scene by scene and decide where each cue starts and stops (Sound On Sound, 2015).</li><li>It isn&#x27;t rigid. The same composer says work often starts before picture lock, and edit changes during scoring are &quot;more rule than exception&quot;.</li><li>One warning, common practice: don&#x27;t fall in love with the temp. If you watch your cut fifty times with a song you can&#x27;t use, nothing else will feel right.</li></ul><p>Music first: when the song is the spine</p><ul><li>Music videos, dance, montages, and ads cut to one track: you cut on the beats and the lyrics.</li><li>Features do it too. On Baby Driver, Edgar Wright picked the songs before the script was finished, and the editor said &quot;every line or beat in a song was a shot and we couldn&#x27;t change the music&quot; (Art of the Cut, 2017).</li><li>Sergio Leone asked Ennio Morricone to write and record the music for Once Upon a Time in the West before shooting, and played it on location (Morricone, Sight and Sound, 2006).</li></ul><p>For AI films: an extra reason to start with the music</p><ul><li>AI clips come out at fixed lengths. If your song is locked before you generate, you can plan each shot to a beat or a line and ask for the right length. You waste fewer generations. That&#x27;s our reasoning, not a published study.</li></ul><p>A workflow that works both ways:</p><ul><li>Rough cut to your song, or to a temp track.</li><li>Lock the picture.</li><li>Final music: keep the song and fit it, or make new cues timed to your cut (see the answer on AI music that follows the timeline).</li><li>Fit the length: Premiere&#x27;s Remix re-edits a track to a set length. DaVinci Resolve Studio can put markers on the beats so you can snap cuts to them.</li><li>When rhythm and feeling disagree, keep the feeling. Walter Murch ranks emotion first (51%) and rhythm third (10%) when judging a cut (In the Blink of an Eye).</li></ul><p class="src">Sources: <a href="https://www.soundonsound.com/techniques/sound-vision" target="_blank" rel="noopener">Sound On Sound, Technical skills for the film &amp; TV composer (Apr 2015)</a> · <a href="https://www.provideocoalition.com/aotc-baby-driver/" target="_blank" rel="noopener">Art of the Cut: Baby Driver (Jul 22, 2017)</a> · <a href="https://www.bfi.org.uk/sight-and-sound/interviews/if-you-want-call-yourself-composer-you-follow-every-step-instrumentation-ennio-morricone-interviewed-2006" target="_blank" rel="noopener">Morricone interview, Sight and Sound (2006)</a> · <a href="https://www.studiobinder.com/blog/walter-murch-rule-of-six/" target="_blank" rel="noopener">Walter Murch&#x27;s Rule of Six (StudioBinder summary)</a> · <a href="https://helpx.adobe.com/premiere-pro/using/video/remix-audio-in-premiere-pro-video.html" target="_blank" rel="noopener">Adobe, Remix in Premiere Pro</a> · <a href="https://nofilmschool.com/davinci-resolve-20-0-1-update" target="_blank" rel="noopener">No Film School, Resolve 20 beat markers (2025)</a><br>Checked Dec 10, 2026</p></div></details><details class="qa" id="qa-story-engagement" data-door="make"><summary><h3>When writing a short film or an ad, what keeps it engaging so every shot pulls the viewer into the next? And what does every film need beyond the shots?</h3></summary><div class="a"><p>Short version: people keep watching because they want to know what happens next to someone they care about. Beautiful shots can&#x27;t do that on their own. The story has to.</p><p>What every film needs:</p><ul><li>Someone to care about. Pixar director Andrew Stanton calls &quot;make me care&quot; the greatest story commandment (TED, 2012). Pixar&#x27;s story rules add: we admire a character for trying more than for succeeding.</li><li>A want, and a cost if they fail. &quot;What are the stakes? Give us reason to root for the character. What happens if they don&#x27;t succeed?&quot; (Pixar rule 16).</li><li>Cause and effect. The South Park writers&#x27; rule: if your scenes join with &quot;and then&quot;, it&#x27;s boring. Join them with &quot;therefore&quot; or &quot;but&quot; (Parker and Stone, NYU, 2011).</li><li>Change. The person or the situation ends different from how it started.</li></ul><p>What pulls the viewer from shot to shot:</p><ul><li>Let them do some of the work. Stanton&#x27;s &quot;2+2&quot; rule: don&#x27;t give the audience 4, give them 2+2 and let them add it up.</li><li>Common practice: each shot answers a small question and raises a new one. Who is that? What&#x27;s in the box? Why is she running?</li><li>Cut for feeling first. Walter Murch ranks emotion as the most important reason for a cut (51%), ahead of story and rhythm (In the Blink of an Eye).</li></ul><p>For ads:</p><ul><li>Google&#x27;s ABCDs: Attention (hook early), Branding (early and often), Connection (make people think or feel something), Direction (ask them to act). Google&#x27;s own Kantar study linked them to a 30% lift in short-term sales likelihood. It&#x27;s Google&#x27;s study, of YouTube ads.</li><li>See also the answer on the first 2 seconds of an AI ad.</li></ul><p>Try this before you generate a single shot:</p><ul><li>Fill in Pixar&#x27;s story spine (rule 4): &quot;Once upon a time there was ___. Every day, ___. One day ___. Because of that, ___. Because of that, ___. Until finally ___.&quot;</li><li>List your scenes. Between each pair, write &quot;therefore&quot; or &quot;but&quot;. Where you can only write &quot;and then&quot;, cut the scene or fix it.</li><li>Ask of every shot: what does the viewer want to know right now?</li></ul><p>This works the same for a kids&#x27; story film. That&#x27;s common practice, not a separate study.</p><p class="src">Sources: <a href="https://www.ted.com/talks/andrew_stanton_the_clues_to_a_great_story" target="_blank" rel="noopener">Andrew Stanton, The clues to a great story (TED, Feb 2012)</a> · <a href="https://www.slashfilm.com/2228181/quote-of-the-day-andrew-stanton-audience/" target="_blank" rel="noopener">/Film, Stanton on &quot;2+2&quot;</a> · <a href="https://www.nyfa.edu/student-resources/pixars-rules-for-great-storytelling/" target="_blank" rel="noopener">Pixar&#x27;s rules of storytelling, Emma Coats (NYFA, Oct 29, 2014)</a> · <a href="https://nofilmschool.com/2015/04/tony-zhou-storytelling-video-essay-f-fake-therefore-but-and-then" target="_blank" rel="noopener">Parker and Stone, &quot;therefore/but&quot; (No Film School, 2015)</a> · <a href="https://www.studiobinder.com/blog/walter-murch-rule-of-six/" target="_blank" rel="noopener">Walter Murch&#x27;s Rule of Six (StudioBinder summary)</a> · <a href="https://support.google.com/google-ads/answer/14783551" target="_blank" rel="noopener">Google Ads Help, the ABCDs (Kantar, Apr 2021)</a><br>Checked Dec 10, 2026</p></div></details><details class="qa" id="qa-too-many-takes" data-door="make"><summary><h3>I have 3–5 good takes of every shot. How do I pick fast and keep my timeline clean?</h3></summary><div class="a"><p>Short version: rank first, cut second. Decide what each shot has to do, pick one take per shot fast, and park the rest where they can&#x27;t clutter the timeline.</p><p>Before you cut</p><ul><li>Lay out the scene first: one sequence per scene, one placeholder per planned shot, in script order, before any footage goes in.</li><li>Rank every take in one quick pass: A1 (the best), maybe, reject. Don&#x27;t compare them yet. Just rank.</li><li>Put your A1 takes in their own bin. Everything else goes in a second bin. Your timeline only ever starts from the A1 bin.</li></ul><p>Pick by the job of the shot</p><ul><li>Ask what the viewer needs to know right now. Choose the take that does that, with the cleanest face, hands and motion. About 10 seconds per choice.</li></ul><p>Rough cut, then try alternates</p><ul><li>Make the rough cut from your A1s only.</li><li>Put a runner-up or two on the tracks above and play the scene. Swap only when the pick fails in context. Delete the rest from the timeline.</li></ul><p>Extra good shots</p><ul><li>A tighter cut is usually better. If a shot adds new information or feeling, keep it. If it only repeats something, cut it.</li><li>Keep the best leftovers in an Extras bin: trailers, social cuts, a director&#x27;s version.</li></ul><p>Fix it at the source</p><ul><li>If a shot misses twice, fix the prompt instead of making take number five. Every extra take is one more decision later.</li></ul><p>Next step: cut one scene this way with a 15-minute limit, then do the next.</p><p class="src">Sources: Alex Vachon, editor, AIFCA thread, Dec 12, 2026<br>Checked Dec 12, 2026</p></div></details><details class="qa" id="qa-aifd-profile" data-door="make"><summary><h3>Where can I make an AI filmmaker profile with all my work and info, to share with clients?</h3></summary><div class="a"><p>Short answer: your AIFD profile is that page. It&#x27;s made to be the one link you send clients: your films, your info, your skills and tools, in one place.</p><ul><li>Already on AIFD? Your profile&#x27;s own link (it starts with aifilmmakersdirectory.com/detail-page/) is the page to share with clients.</li><li>Not on AIFD yet? Create your profile here: <a href="https://aifilmmakersdirectory.com/add-new-business" target="_top">https://aifilmmakersdirectory.com/add-new-business</a></li><li>Make it stronger with Audit Your Profile: <a href="https://aifilmmakersdirectory.com/pages/audit-your-profile" target="_top">https://aifilmmakersdirectory.com/pages/audit-your-profile</a>. Go through the prompts and it assesses your profile and shows you where to improve: your real name in the Listing Name, your description, your Skills &amp; Tools, and 3 to 5 real projects.</li><li>Want to show more than one video? Put your reel in the YouTube field of your profile&#x27;s Links. Then paste your other films at the end of your description, one link per line (YouTube, Vimeo or Loom), nothing else on that line. On a Pro profile each one shows as a player, up to 6. Your words stay on top, so clients and search engines read who you are first.</li><li>Not satisfied with this answer? Post your question in AIFCA, the AI Film Career Accelerator community on Skool: <a href="https://www.skool.com/aifilmcareeraccelerator" target="_blank" rel="noopener">https://www.skool.com/aifilmcareeraccelerator</a></li></ul><p>Next step: open your profile, run it through the audit, and fix the first thing it flags.</p><p class="src">Sources: Alex Vachon, AIFD, Dec 14, 2026 · <a href="https://aifilmmakersdirectory.com/pages/audit-your-profile" target="_blank" rel="noopener">Audit Your Profile</a> · <a href="https://www.skool.com/aifilmcareeraccelerator" target="_blank" rel="noopener">AIFCA on Skool</a><br>Checked Dec 14, 2026</p></div></details><details class="qa" id="qa-ad-hook" data-door="make"><summary><h3>What should the first 2 seconds of an AI ad do?</h3></summary><div class="a"><p>Everyone has the same models now. The look doesn&#x27;t sell anymore. The story does. Every ad that works has these five things:</p><ul><li>A hook in the first 2 seconds. A face, a problem, or something that shouldn&#x27;t be there.</li><li>One person, one problem. Not &quot;busy professionals&quot;. Her, late, coffee everywhere.</li><li>One turn. The moment the product shows up and things change.</li><li>A result you can SEE. Not &quot;feel more confident&quot;. The stain gone. The phone ringing.</li><li>One ask. One. &quot;Tap to try it.&quot; Not three.</li></ul><p>Before you generate anything, write those five lines. If you can&#x27;t, you don&#x27;t have an ad yet. You have a pretty clip.</p><p class="src">Sources: Edge Drop #2: AI ads that sell (YouTube search data via vidIQ)<br>Edge Drop #2, Dec 6, 2026</p></div></details><details class="qa" id="qa-microdrama-platforms" data-door="make"><summary><h3>Which AI microdrama platforms actually pay creators?</h3></summary><div class="a"><p>Great splits, tiny audiences. Their terms as read on Nov 12, 2026:</p><ul><li>Drama Drama: 80% to you, non-exclusive, $10 payout minimum. But a month after launch it had 11 creators and 12 followers in total.</li><li>Escape.ai: 70% of net, non-exclusive, and the strongest &quot;no AI training on your work&quot; clause found. No view counts shown anywhere.</li><li>StoReel: $34M raised and a real app. But they choose which series they distribute, and the rates aren&#x27;t public.</li><li>Vigloo: 400+ titles in 10 languages. Open publishing for outside creators was promised for the second half of 2026. Worth watching.</li></ul><p>The catch: no public proof was found that any of these platforms has paid an outside creator yet. 80% of nothing is nothing. The most reliable money today is getting hired by a studio that makes microdramas.</p><p>The rules: non-exclusive only, always. Never pay to get distributed. Read the rights clause before you enter any contest.</p><p class="src">Sources: Platform terms, read Nov 12, 2026 · Edge Drop #3: Where AI microdramas actually pay<br>Edge Drop #3, Dec 6, 2026</p></div></details><details class="qa" id="qa-land-a-gig" data-door="make"><summary><h3>How do I apply for an AI video gig and actually get picked?</h3></summary><div class="a"><p>Most people apply the same way: &quot;Hi, I&#x27;m interested, here&#x27;s my reel.&quot; That&#x27;s how you end up in the pile.</p><ul><li>Read the brief twice. If they list 5 requirements and you meet 3, skip it.</li><li>Apply EXACTLY the way they ask. Not following the instructions is the fastest way to get skipped.</li><li>Show them THEIR project, not your whole reel. One to three pieces that match the brief beat a 3-minute reel.</li><li>Name the tools they named, and what you made with them.</li><li>Send your AIFD profile link as your portfolio: reel at the top, tools listed, contact info working.</li><li>Be early. A post that&#x27;s 3 hours old can already have dozens of comments.</li><li>Follow up once. No answer after 3 or 4 days? One short, friendly nudge. Then move on.</li></ul><p class="src">Sources: Edge: How to land an AI video gig · <a href="https://aifilmmakersdirectory.com/pages/audit-your-profile" target="_blank" rel="noopener">Audit your AIFD profile</a><br>Edge bank, Dec 6, 2026</p></div></details><details class="qa" id="qa-charge-ugc" data-door="make"><summary><h3>How much should I charge for a 30-second AI ad?</h3></summary><div class="a"><p>Edge has no rate card. What it has is real numbers from AIFD:</p><ul><li>A brief posted on AIFD Jobs &amp; Gigs: one 30 to 60 second AI promo video for social, budget $450 - $600 (New Delphi Media, approved Nov 20, 2026).</li><li>Starting rates Pros publish on their own AIFD profiles: under $500, $500+, and $2,000+. One Pro states projects from $500 for 30 seconds, with the final quote depending on the concept, detail, production time, voiceover and which AI models the project needs.</li></ul><p>Model prices change week to week, so tie every quote to the models it was priced on.</p><p class="src">Sources: <a href="https://aifilmmakersdirectory.com/pages/jobs-gigs" target="_blank" rel="noopener">AIFD Jobs &amp; Gigs, open briefs</a> · <a href="https://aifilmmakersdirectory.com/detail-page/vikrant-dubey-ai-film-production" target="_blank" rel="noopener">AIFD profiles (Berjon, Brien, Dubey as read Oct 29, 2026)</a> · <a href="https://aifilmmakersdirectory.com/detail-page/aya-alqaderi-a2z-world" target="_blank" rel="noopener">Aya Alqaderi, AIFD profile (read Dec 8, 2026)</a><br>Briefs Nov 20; profiles Oct 29 and Dec 8, 2026</p></div></details><details class="qa" id="qa-search-order" data-door="hire"><summary><h3>How does AIFD Edge order search results?</h3></summary><div class="a"><p>By membership and confirmed availability, not by quality. AIFD does not rank talent or recommend anyone.</p><ul><li>First: Pro AI filmmakers on Edge, each with a light. Green means AIFD confirmed by hand that they are taking work now.</li><li>Then: other Pro members.</li><li>Then: free members, shown lighter.</li></ul><p>Inside each group, profiles that list more of what you asked for come first. Every match comes from the member&#x27;s own AIFD profile: the categories, tools, languages and starting rate they chose themselves.</p><p class="src">Sources: <a href="https://aifilmmakersdirectory.com/pages/edge" target="_blank" rel="noopener">AIFD Edge search rules</a><br>Rules as of Dec 10, 2026</p></div></details><details class="qa" id="qa-paste-job-post" data-door="hire"><summary><h3>Can I paste my job post to find AI filmmakers?</h3></summary><div class="a"><p>Yes. Paste the post or describe the job in your own words: the format, the tools, the industry, a city, a language, a budget.</p><p>Edge reads it into AIFD&#x27;s own list of categories and tools, then shows every profile that lists them. If nobody lists it yet, post it as a brief: it&#x27;s free, AIFD reviews every brief, and Pro AI filmmakers apply with their profiles.</p><p class="src">Sources: <a href="https://aifilmmakersdirectory.com/pages/edge" target="_blank" rel="noopener">AIFD Edge</a> · <a href="https://aifilmmakersdirectory.com/pages/jobs-gigs#brief" target="_blank" rel="noopener">Post a brief</a><br>Dec 10, 2026</p></div></details></div>
+  <p class="fine" id="qnone" hidden>Nothing here matches that yet. Ask it in the Ask Edge box above.</p>
+  <button type="button" class="btn ghost" id="qmore" hidden>Show all</button>
+</section>
+
+<p class="getlisted only-mk">Make AI films? <a href="https://aifilmmakersdirectory.com/add-new-business" target="_top">Get listed free →</a></p>
+<section class="sec wl" id="waitlist"><div class="sh"><h2>The Edge app is coming</h2></div>
+  <form id="wlForm" novalidate><p class="one">One email when it’s ready. No spam.</p>
+    <div class="wlrow"><input id="wlemail" type="email" autocomplete="email" required maxlength="200" aria-label="Your email" placeholder="Your email">
+    <button type="submit" class="btn acc" id="wlsend">Join the waitlist</button></div>
+    <p class="err" id="wlerr" hidden></p>
+    <p class="ok" id="wlok" hidden>You’re on the list. We’ll email you once, when the Edge app is ready.</p>
+  </form></section>
+<p class="partners">Make an AI tool? <a href="https://aifilmmakersdirectory.com/pages/ai-tools-platforms#present-your-tool" target="_top">We welcome partners →</a></p>
+</main>
+
+<footer class="foot"><p>AIFD Edge by <a href="https://aifilmmakersdirectory.com" target="_top">AI Filmmakers Directory</a>. Free. Answers checked up to Dec 14, 2026. We never rank or recommend members.</p></footer>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "name": "AIFD Edge: answers for producers and AI filmmakers",
+ "url": "https://read.aifilmmakersdirectory.com/edge/",
+ "publisher": {
+  "@type": "Organization",
+  "name": "AI Filmmakers Directory",
+  "url": "https://aifilmmakersdirectory.com"
+ },
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How does AIFD Edge order search results?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "By membership and confirmed availability, not by quality. AIFD does not rank talent or recommend anyone. First: Pro AI filmmakers on Edge, each with a light. Green means AIFD confirmed by hand that they are taking work now. Then: other Pro members. Then: free members, shown lighter. Inside each group, profiles that list more of what you asked for come first. Every match comes from the member's own AIFD profile: the categories, tools, languages and starting rate they chose themselves."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I paste my job post to find AI filmmakers?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Paste the post or describe the job in your own words: the format, the tools, the industry, a city, a language, a budget. Edge reads it into AIFD's own list of categories and tools, then shows every profile that lists them. If nobody lists it yet, post it as a brief: it's free, AIFD reviews every brief, and Pro AI filmmakers apply with their profiles."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What does an AI video project cost?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Two briefs posted by employers on the AIFD Jobs & Gigs page (approved Nov 20, 2026): New Delphi Media: one 30 to 60 second AI promo video for social, budget $450 - $600, deadline Dec 20. IGM Media: generative and hybrid (live action plus AI) entertainment projects, budget $10,000+, deadline flexible. The AIFD brief form offers these budget bands: Under $500, $500 - $2,000, $2,000 - $10,000, $10,000+, Salary / hourly (role), Not sure yet. Two briefs are a small sample, not a market rate."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What do AI filmmakers charge? Starting rates on AIFD profiles",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Some Pro AI filmmakers state a starting rate on their AIFD profile: Benjamin Berjon (AI Films): Starting rate: under $500. Gabriel Brien (Crimson Spark Agency): Starting rate: $500+. Vikrant Dubey (AI Film Production): Starting rate: $2,000+. Aya Alqaderi (A2Z World): projects start from $500 for 30 seconds. The final quote depends on the concept, the level of detail, production time, voiceover, and which AI models the project needs. The other Pros on Edge do not state a rate on their profile. A starting rate is not a quote: ask for one through a brief."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What do staff AI video roles pay?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Pay stated in job posts on the AIFD Gig Board, week of Dec 2, 2026: Whiskey Library, AI Video Editor, Direct Response Ads: $800 - $1,200 / month + bonus. Designity, AI-Enabled Creative Director (US-based): $90K - $110K. Fox Entertainment (FoxNXT), AI Supervisor, Scripted: $114K - $150K. Cineflix, AI Artist, AI Production Unit: CAD 90,000 - 110,000 / year. These are salaries for staff roles, not project fees."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What does AI generation itself cost, and why do quotes change?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "HappyWan on fal: $0.10 a second at 720p, $0.20 at 1080p (standard tier), 50% off until Dec 14, 00:00 UTC. Google Flow retired Veo 3.1 Fast and Quality. Workflows built on them need a re-test and a new quote. Model prices and availability change week to week, so a quote is tied to the models it was priced on."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What rights and paperwork should I ask for before I sign?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Acquirers ask for documentation: the tools used, how much of the work they did, the tool licence agreements, and the human contribution at each stage. The US Copyright Office requires human authorship to be shown and AI content to be disclosed. E&O insurance depends on a chain-of-title review. Some insurers added generative-AI exclusions from January 2026; a law firm says they are not yet universal. Instagram and Facebook can stop recommending realistic AI content that carries no AI label. Label AI people in client ads. This is not legal advice. For anything you sign, check with an entertainment attorney."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How long does an AI video take to make?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Edge has no sourced turnaround times yet. The briefs posted on AIFD so far state deadlines (Dec 20; flexible), not how long the work took. Ask for a schedule in the quote, and put your deadline in the brief."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "My character keeps changing face between shots. How do I fix that?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Fix it before you generate. As Josh Daws put it: \"Most AI consistency problems are actually pre-production problems.\" Four creators who don't know each other landed on the same fix: build the \"bible\" before the first video shot. Character sheets, plural, at 4K (Josh Daws): a full turnaround (front, side, back) generated at native 4K, a wardrobe detail sheet, a neutral-face expression sheet, and weather and lighting sheets if the story changes them. A \"map\" for every hero prop, too (Ivanna): if an object matters to the story, it gets a sheet, on the same grey studio backdrop as the character. Name your references inside the prompt: @Image1 is the heroine, @Image2 is her umbrella. The model can't keep something consistent if it doesn't know which picture is which. One board per shot (Dan Kuda): each shot gets its own reference frame: framing, set, who's where. Lock the voice-over before any video: timing comes from the voice. Build the shots to it. Check sheet before the expensive render (from Hamza Khalid's Claude Code shorts prompt): one still per shot on a single page, circle anything that drifted, fix only that, then render. Not tested by AIFD yet: these are four creators' methods, credited."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which AI models handle Arabic lip sync and Arabic dialogue with proper pronunciation?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Short version: make the Arabic voice first, then lip-sync the face to it. Most video models that generate their own audio don't list Arabic yet. The voice: ElevenLabs lists Arabic on all its current speech models (v4, v3, Multilingual v2, Flash v2.5). Multilingual v2 names Saudi and UAE Arabic. Its voice library has Egyptian-accent voices. An outside check: a March 2026 research paper scored ElevenLabs v3 on 7 kinds of Arabic. It sounded natural in all of them. Dialect accuracy was best on Egyptian, MSA and Emirati, and weakest on Moroccan and Saudi. The authors were comparing it to their own model. That model, Habibi, is free and open: 12+ dialects, no diacritics needed. It's a research tool, not an app. Gulf specialists exist: Munsit Emirati (CNTXT AI) and Faseeh (Actualize: Emirati, Najdi, Hijazi, Kuwaiti, Omani, Qatari). Both are built for businesses. The quality claims are their own. The lip sync: Lip-sync tools that follow the audio you upload work in any language, Arabic included, as their makers describe them: Higgsfield Lipsync Studio, sync.so (lipsync-2-pro) and Kling's Lip Sync tool. No side-by-side Arabic test was found. Already have a finished English video? HeyGen dubs it into Arabic with lip sync and a clone of the speaker's voice. You pick MSA, or a Gulf, Egyptian or Levantine voice (HeyGen's own page). Video models that speak for themselves: Seedance 2.5: Arabic is on a language list from an independent site, not from ByteDance. One review (Sep 2026) found the Arabic voice good but the mouth movement the weakest of every language it tried, and advised silent video plus a separate lip-sync. It didn't publish how it tested. Kling 3.0 speaks Chinese, English, Japanese, Korean and Spanish. Kling 4.0 speaks \"more than ten\" languages. Arabic isn't confirmed on either. Veo 3.1: Google lists English as its prompt language. Gemini Omni Flash publishes no language list. No Arabic evidence for either. Before you generate: Pick the dialect before you write, and name it in the prompt: \"Gulf Arabic, Emirati accent\", not just \"Arabic\". A Seedance 2.5 guide says naming the accent works better than the bare language. Add tashkeel to any word that can be read two ways. Research shows missing diacritics cause mispronunciation. This is common practice, not a documented ElevenLabs feature. Have a native speaker of that dialect listen before you deliver. Not tested by AIFD yet. Vendor pages say what's supported. Only a listen tells you if it sounds right."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How can I get an AI music tool to change its mood and rhythm at the exact moments I need, like a film score?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Short version: don't ask for one song. Score it in sections that match your cut. ElevenLabs Music lets you type the length of each section. With the other tools, you make each mood separately and join them in the edit. The tool that takes timings: ElevenLabs Music A \"composition plan\" breaks the track into up to 30 sections. Each one has its own length (3 seconds to 2 minutes), its own styles to include and avoid, and its own lyrics (ElevenLabs docs). Example: 0:00-0:20 \"calm eerie horror ambience, low drones, sparse\"; 0:20-0:58 \"building suspense, pulsing low strings, heartbeat percussion\"; 0:58-end \"fast intense thriller chase, driving percussion, staccato strings, brass hits\". Write the styles in English. Lyrics can be in any language, Arabic included (ElevenLabs docs). In the web app you can add a section, drag it longer, and set its styles. You can also regenerate one section and keep the rest (ElevenLabs help center). The docs don't promise the change lands on the exact frame. Check where it lands and nudge it in the edit. Suno: You can't type timestamps. You control structure instead. In the Song Editor you can add a section with a set number of beats, replace one section with a prompt (\"make this darker\"), extend, crop, and get stems (Suno help). Beats into seconds: at 120 BPM, one beat is half a second, so 0:58 is about beat 116. That's plain arithmetic, not a Suno feature. Suno v6 (Sep 9, 2026) accepts a video as input. Suno doesn't say the music follows your cuts. Others: Adobe Firefly Generate Soundtrack: upload your video and the music matches its length, with a prompt suggested from the video. Adobe doesn't say it changes mood at set times. Udio: downloads have been off since Oct 30, 2025, after its Universal deal. You can't take a track out for a film. How real scores do it (common practice): Cut the film first, or near enough. Write a cue list: time + what changes (\"0:05 eerie in\", \"0:58 chase hit\"). One cue per mood, not one song. Make each a bit longer than the scene. Join them in the edit. Hide the switch under a hard cut, a sound effect, or a riser into a hit at 0:58. Fine-tune the length: DaVinci Resolve Studio can put markers on the beats (AI Detect Music Beats), and Premiere's Remix re-edits a track to the length you set. Not tested by AIFD yet. The timing controls are documented. How tight they land on picture is something to check on your own cut."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "When I have a full soundtrack or song for my film, should I cut to the music, or edit first and match the music after?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Short version: it depends on what leads. If the song IS the structure (music video, montage, most ads built on one track), music first. If the story leads (drama, short film), cut picture first and fit or score the music after. Both are standard. Picture first: the film and TV norm The editor cuts with temporary music. When the cut is near final, the director and composer sit down for a \"spotting session\": they go scene by scene and decide where each cue starts and stops (Sound On Sound, 2015). It isn't rigid. The same composer says work often starts before picture lock, and edit changes during scoring are \"more rule than exception\". One warning, common practice: don't fall in love with the temp. If you watch your cut fifty times with a song you can't use, nothing else will feel right. Music first: when the song is the spine Music videos, dance, montages, and ads cut to one track: you cut on the beats and the lyrics. Features do it too. On Baby Driver, Edgar Wright picked the songs before the script was finished, and the editor said \"every line or beat in a song was a shot and we couldn't change the music\" (Art of the Cut, 2017). Sergio Leone asked Ennio Morricone to write and record the music for Once Upon a Time in the West before shooting, and played it on location (Morricone, Sight and Sound, 2006). For AI films: an extra reason to start with the music AI clips come out at fixed lengths. If your song is locked before you generate, you can plan each shot to a beat or a line and ask for the right length. You waste fewer generations. That's our reasoning, not a published study. A workflow that works both ways: Rough cut to your song, or to a temp track. Lock the picture. Final music: keep the song and fit it, or make new cues timed to your cut (see the answer on AI music that follows the timeline). Fit the length: Premiere's Remix re-edits a track to a set length. DaVinci Resolve Studio can put markers on the beats so you can snap cuts to them. When rhythm and feeling disagree, keep the feeling. Walter Murch ranks emotion first (51%) and rhythm third (10%) when judging a cut (In the Blink of an Eye)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "When writing a short film or an ad, what keeps it engaging so every shot pulls the viewer into the next? And what does every film need beyond the shots?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Short version: people keep watching because they want to know what happens next to someone they care about. Beautiful shots can't do that on their own. The story has to. What every film needs: Someone to care about. Pixar director Andrew Stanton calls \"make me care\" the greatest story commandment (TED, 2012). Pixar's story rules add: we admire a character for trying more than for succeeding. A want, and a cost if they fail. \"What are the stakes? Give us reason to root for the character. What happens if they don't succeed?\" (Pixar rule 16). Cause and effect. The South Park writers' rule: if your scenes join with \"and then\", it's boring. Join them with \"therefore\" or \"but\" (Parker and Stone, NYU, 2011). Change. The person or the situation ends different from how it started. What pulls the viewer from shot to shot: Let them do some of the work. Stanton's \"2+2\" rule: don't give the audience 4, give them 2+2 and let them add it up. Common practice: each shot answers a small question and raises a new one. Who is that? What's in the box? Why is she running? Cut for feeling first. Walter Murch ranks emotion as the most important reason for a cut (51%), ahead of story and rhythm (In the Blink of an Eye). For ads: Google's ABCDs: Attention (hook early), Branding (early and often), Connection (make people think or feel something), Direction (ask them to act). Google's own Kantar study linked them to a 30% lift in short-term sales likelihood. It's Google's study, of YouTube ads. See also the answer on the first 2 seconds of an AI ad. Try this before you generate a single shot: Fill in Pixar's story spine (rule 4): \"Once upon a time there was ___. Every day, ___. One day ___. Because of that, ___. Because of that, ___. Until finally ___.\" List your scenes. Between each pair, write \"therefore\" or \"but\". Where you can only write \"and then\", cut the scene or fix it. Ask of every shot: what does the viewer want to know right now? This works the same for a kids' story film. That's common practice, not a separate study."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "I have 3–5 good takes of every shot. How do I pick fast and keep my timeline clean?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Short version: rank first, cut second. Decide what each shot has to do, pick one take per shot fast, and park the rest where they can't clutter the timeline. Before you cut Lay out the scene first: one sequence per scene, one placeholder per planned shot, in script order, before any footage goes in. Rank every take in one quick pass: A1 (the best), maybe, reject. Don't compare them yet. Just rank. Put your A1 takes in their own bin. Everything else goes in a second bin. Your timeline only ever starts from the A1 bin. Pick by the job of the shot Ask what the viewer needs to know right now. Choose the take that does that, with the cleanest face, hands and motion. About 10 seconds per choice. Rough cut, then try alternates Make the rough cut from your A1s only. Put a runner-up or two on the tracks above and play the scene. Swap only when the pick fails in context. Delete the rest from the timeline. Extra good shots A tighter cut is usually better. If a shot adds new information or feeling, keep it. If it only repeats something, cut it. Keep the best leftovers in an Extras bin: trailers, social cuts, a director's version. Fix it at the source If a shot misses twice, fix the prompt instead of making take number five. Every extra take is one more decision later. Next step: cut one scene this way with a 15-minute limit, then do the next."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where can I make an AI filmmaker profile with all my work and info, to share with clients?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Short answer: your AIFD profile is that page. It's made to be the one link you send clients: your films, your info, your skills and tools, in one place. Already on AIFD? Your profile's own link (it starts with aifilmmakersdirectory.com/detail-page/) is the page to share with clients. Not on AIFD yet? Create your profile here: https://aifilmmakersdirectory.com/add-new-business Make it stronger with Audit Your Profile: https://aifilmmakersdirectory.com/pages/audit-your-profile. Go through the prompts and it assesses your profile and shows you where to improve: your real name in the Listing Name, your description, your Skills & Tools, and 3 to 5 real projects. Want to show more than one video? Put your reel in the YouTube field of your profile's Links. Then paste your other films at the end of your description, one link per line (YouTube, Vimeo or Loom), nothing else on that line. On a Pro profile each one shows as a player, up to 6. Your words stay on top, so clients and search engines read who you are first. Not satisfied with this answer? Post your question in AIFCA, the AI Film Career Accelerator community on Skool: https://www.skool.com/aifilmcareeraccelerator Next step: open your profile, run it through the audit, and fix the first thing it flags."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What should the first 2 seconds of an AI ad do?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Everyone has the same models now. The look doesn't sell anymore. The story does. Every ad that works has these five things: A hook in the first 2 seconds. A face, a problem, or something that shouldn't be there. One person, one problem. Not \"busy professionals\". Her, late, coffee everywhere. One turn. The moment the product shows up and things change. A result you can SEE. Not \"feel more confident\". The stain gone. The phone ringing. One ask. One. \"Tap to try it.\" Not three. Before you generate anything, write those five lines. If you can't, you don't have an ad yet. You have a pretty clip."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which AI microdrama platforms actually pay creators?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Great splits, tiny audiences. Their terms as read on Nov 12, 2026: Drama Drama: 80% to you, non-exclusive, $10 payout minimum. But a month after launch it had 11 creators and 12 followers in total. Escape.ai: 70% of net, non-exclusive, and the strongest \"no AI training on your work\" clause found. No view counts shown anywhere. StoReel: $34M raised and a real app. But they choose which series they distribute, and the rates aren't public. Vigloo: 400+ titles in 10 languages. Open publishing for outside creators was promised for the second half of 2026. Worth watching. The catch: no public proof was found that any of these platforms has paid an outside creator yet. 80% of nothing is nothing. The most reliable money today is getting hired by a studio that makes microdramas. The rules: non-exclusive only, always. Never pay to get distributed. Read the rights clause before you enter any contest."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I apply for an AI video gig and actually get picked?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Most people apply the same way: \"Hi, I'm interested, here's my reel.\" That's how you end up in the pile. Read the brief twice. If they list 5 requirements and you meet 3, skip it. Apply EXACTLY the way they ask. Not following the instructions is the fastest way to get skipped. Show them THEIR project, not your whole reel. One to three pieces that match the brief beat a 3-minute reel. Name the tools they named, and what you made with them. Send your AIFD profile link as your portfolio: reel at the top, tools listed, contact info working. Be early. A post that's 3 hours old can already have dozens of comments. Follow up once. No answer after 3 or 4 days? One short, friendly nudge. Then move on."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How much should I charge for a 30-second AI ad?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Edge has no rate card. What it has is real numbers from AIFD: A brief posted on AIFD Jobs & Gigs: one 30 to 60 second AI promo video for social, budget $450 - $600 (New Delphi Media, approved Nov 20, 2026). Starting rates Pros publish on their own AIFD profiles: under $500, $500+, and $2,000+. One Pro states projects from $500 for 30 seconds, with the final quote depending on the concept, detail, production time, voiceover and which AI models the project needs. Model prices change week to week, so tie every quote to the models it was priced on."
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "VideoObject",
+ "name": "ANTHROPY | AI Short Film | Higgsfield Talent Contest",
+ "description": "Film of the day on AIFD Edge, chosen by Alex Vachon: The $200K winner of Higgsfield's Talent Contest: a mother builds a VR device so her daughter will need her less. 7 minutes that show how far AI storytelling has come.",
+ "thumbnailUrl": "https://i.ytimg.com/vi/IIiAkVD38hA/maxresdefault.jpg",
+ "embedUrl": "https://www.youtube-nocookie.com/embed/IIiAkVD38hA",
+ "url": "https://www.youtube.com/watch?v=IIiAkVD38hA",
+ "author": {
+  "@type": "Person",
+  "name": "kasheev"
+ },
+ "uploadDate": "2026-11-23"
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "VideoObject",
+ "name": "The Seventh",
+ "description": "Film of the week · AIFD member on AIFD Edge, chosen by Alex Vachon: THE SEVENTH hooks you in the first seconds and pulls you into a world full of mystery and magic, where the stories of several generations wind around each other. Aya speaks real film language: breathtaking wide shots, punctuated by extreme close-ups. And because the story moves through a whole family, you get attached to these people. You care what happens to them.",
+ "thumbnailUrl": "https://i.ytimg.com/vi/exyZa7nbmjQ/maxresdefault.jpg",
+ "embedUrl": "https://www.youtube-nocookie.com/embed/exyZa7nbmjQ",
+ "url": "https://www.youtube.com/watch?v=exyZa7nbmjQ",
+ "author": {
+  "@type": "Person",
+  "name": "Aya Alqaderi",
+  "url": "https://www.youtube.com/@A2ZAiSTATION",
+  "sameAs": "https://aifilmmakersdirectory.com/detail-page/aya-alqaderi-a2z-world"
+ },
+ "uploadDate": "2026-12-16"
+}
+</script>
+<script>
+(function(){
+"use strict";
+/* AIFD Edge v4 (2026-12-13, black makeover). One page, two views:
+   "AI filmmakers, click here" (mk, default) and "Producers, click here" (pr). The view only shows/hides and reorders
+   sections with CSS (html[data-view]); every section stays in the DOM for crawlers. */
+var WEBHOOK="https://services.leadconnectorhq.com/hooks/1yvm9VVGILR0xqz82DyY/webhook-trigger/9vxinLqWOFA0AsHGJ1QR", READY=true, BRIEF="https://aifilmmakersdirectory.com/pages/jobs-gigs#brief", ANSWER="https://aifd-search-proxy.cartouchecreations.workers.dev/answer", SITE="https://aifilmmakersdirectory.com";
+var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var norm=function(s){return String(s||"").toLowerCase().replace(/[“”]/g,'"').replace(/[‘’]/g,"'").replace(/\s+/g," ").trim()};
+var STOP={"and":1,"the":1,"for":1,"with":1,"who":1,"make":1,"makes":1,"video":1,"videos":1,"film":1,"films":1,"need":1,"want":1,"someone":1,"that":1,"can":1,"you":1,"any":1};
+var words=function(s){return norm(s).split(/[^a-z0-9$+]+/).map(function(x){return x.replace(/s$/,"")}).filter(function(x){return x.length>1&&!STOP[x]&&!STOP[x+"s"]})};
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+var root=document.documentElement;
+
+/* ---------- GHL iframe height (same pattern as the other AIFD pages) ---------- */
+var raf=0;
+function height(){if(raf)return;raf=requestAnimationFrame(function(){raf=0;try{window.parent.postMessage({type:"iframeHeight",height:document.body.scrollHeight},"*")}catch(_){}})}
+window.__edgeHeight=height;
+window.addEventListener("load",height);window.addEventListener("resize",height);
+$$("details").forEach(function(d){d.addEventListener("toggle",height)});
+
+/* ---------- scroll to a section (Edge sits in a full-height cross-origin iframe: ask the site header, aifdScrollTo) ---------- */
+function goTo(id){
+  var sec=document.getElementById(id);if(!sec)return;
+  var h=$("h2",sec)||sec;
+  var calm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var y=Math.max(0,h.getBoundingClientRect().top+(window.scrollY||0)-28);
+  var framed=false;try{framed=window.parent!==window}catch(_){framed=true}
+  var fallback=function(){try{h.scrollIntoView({block:"start",behavior:calm?"auto":"smooth"})}catch(_){}};
+  if(!framed){fallback();return}
+  try{window.parent.postMessage({type:"aifdScrollTo",y:y},"*")}catch(_){}
+}
+window.__edgeGo=function(id){if(id==="door-hire")setView("pr");setTimeout(function(){goTo(id)},60)}; /* search.js: ?q= lands on the search */
+$$("a[data-go]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();goTo(a.getAttribute("data-go"))})});
+
+/* ---------- views ---------- */
+var view="mk";
+function door(){return view==="pr"?"hire":"make"}
+function setView(v){
+  view=v==="pr"?"pr":"mk"; root.setAttribute("data-view",view);
+  $$(".views button[data-v]").forEach(function(b){b.setAttribute("aria-pressed",String(b.getAttribute("data-v")===view))});
+  var aq=$("#aq"); if(aq)aq.placeholder=aq.getAttribute(view==="pr"?"data-pr":"data-mk");
+  showAll=false; searchQA(); height();
+}
+$$(".views button[data-v]").forEach(function(b){b.addEventListener("click",function(){
+  setView(b.getAttribute("data-v"));
+  try{history.replaceState(null,"",location.pathname+location.search+(view==="pr"?"#view=pro":"#view=filmmakers"))}catch(_){}
+})});
+
+/* ---------- checked answers library: this view's answers, 6 first, then "Show all" ---------- */
+var FIRST=6, showAll=false;
+var qas=$$("#qa .qa").map(function(el){return {el:el,door:el.getAttribute("data-door"),text:norm(el.textContent)}});
+function searchQA(){
+  var w=words(($("#qs")||{}).value||""), n=0, shown=0;
+  qas.forEach(function(q){
+    var ok=q.door===door()&&w.every(function(x){return q.text.indexOf(x)>-1});
+    if(ok)n++;
+    var vis=ok&&(showAll||w.length||n<=FIRST);
+    q.el.hidden=!vis; if(vis)shown++;
+    if(w.length)q.el.open=ok&&n<=3;
+  });
+  var m=$("#qmore"); if(m){m.hidden=showAll||w.length>0||n<=FIRST;m.textContent="Show all "+n}
+  var none=$("#qnone"); if(none)none.hidden=n>0;
+  height();
+}
+if($("#qs"))$("#qs").addEventListener("input",searchQA);
+if($("#qmore"))$("#qmore").addEventListener("click",function(){showAll=true;searchQA()});
+function goAnswer(id){
+  var t=document.getElementById("qa-"+String(id).replace(/[^a-z0-9-]/gi,""));if(!t)return false;
+  setView(t.getAttribute("data-door")==="hire"?"pr":"mk"); showAll=true; searchQA();
+  t.hidden=false;t.open=true;height();
+  setTimeout(function(){var y=t.getBoundingClientRect().top+(window.scrollY||0);try{t.scrollIntoView({block:"start"})}catch(_){}try{window.parent.postMessage({type:"aifdScrollTo",y:y},"*")}catch(_){}},120);
+  return true;
+}
+
+/* ---------- Ask Edge: question + email (v4). Door comes from the view. firstName is sent empty (the GHL
+   Edge question branch only prints it in Alex's own notification subject/body; nothing goes to the visitor). ---------- */
+function lx(s){ /* 2026-12-14: escape, then make full https:// URLs clickable */
+  return esc(s).replace(/https:\/\/[^\s<>"']+/g,function(m){var u=m.replace(/[.,;:)]+$/,""),r=m.slice(u.length);return '<a href="'+u+'" '+(u.indexOf(SITE)===0?'target="_top"':'target="_blank" rel="noopener"')+'>'+u+'</a>'+r});
+}
+function lines(t){ /* answer text -> <p>/<ul>, escaped */
+  var out=[],ul=[];function flush(){if(ul.length){out.push("<ul>"+ul.map(function(x){return "<li>"+lx(x)+"</li>"}).join("")+"</ul>");ul=[]}}
+  String(t||"").split(/\n+/).forEach(function(l){l=l.trim();if(!l)return;if(/^[-•*]\s+/.test(l))ul.push(l.replace(/^[-•*]\s+/,""));else{flush();out.push("<p>"+lx(l)+"</p>")}});
+  flush();return out.join("");
+}
+function safeUrl(u){return /^https:\/\//i.test(String(u||""))?String(u):""}
+var LENS='<svg class="lensd" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="200" fill="#ff4026"/><path d="M256 256H512A256 256 0 0 1 512 768H256Z" fill="#fff"/><circle class="lens" cx="512" cy="512" r="137.5" fill="#15a352"/></svg>';
+function proCard(p){
+  var light=p.edge?(p.available?'<span class="pill on">'+LENS+'Available now</span>':'<span class="pill off"><span class="dot"></span>Availability not confirmed</span>'):"";
+  return '<article class="pro dir'+(p.edge?"":" t2")+'"><h3>'+esc(p.name)+'</h3><p class="who">'+esc(p.location||"Location not listed")+' · PRO'+(p.edge?" · on Edge":"")+'</p>'+
+    (light?'<div class="pills">'+light+'</div>':'')+(p.available&&p.conf?'<p class="conf">'+esc(p.conf)+'</p>':'')+
+    '<p class="why">On their profile: '+(p.matched||[]).map(function(m){return "<b>"+esc(m)+"</b>"}).join(", ")+'</p>'+
+    '<a class="view" href="'+esc(safeUrl(p.url))+'" target="_blank" rel="noopener">See profile and work →</a></article>';
+}
+function showInstant(r){
+  var h=r.verified?'<p class="lbl ok">'+esc(r.label||"Checked answer by AIFD")+'</p>':'<p class="lbl warn">Instant answer: not yet checked by AIFD</p>';
+  if(r.checked&&!r.verified)h+='<p class="checked">Edge has a checked answer on this: <a href="'+esc(safeUrl(r.checked.url))+'" data-a="'+esc(r.checked.id)+'">'+esc(r.checked.q)+' →</a></p>';
+  h+='<div class="a">'+lines(r.answer)+'</div>';
+  if(r.sources&&r.sources.length)h+='<p class="src"><b>Sources</b></p><ul class="srcl">'+r.sources.map(function(s){var u=safeUrl(s.url);return '<li>'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(s.title||u)+'</a>':esc(s.title))+(s.date?' <span>· '+esc(s.date)+'</span>':'')+'</li>'}).join("")+'</ul>';
+  else h+='<p class="src">No outside sources were needed or found for this one.</p>';
+  if(r.relatedAnswers&&r.relatedAnswers.length)h+='<p class="src"><b>Related checked answers:</b> '+r.relatedAnswers.map(function(x){return '<a href="'+esc(safeUrl(x.url))+'" data-a="'+esc(x.id)+'">'+esc(x.q)+'</a>'}).join(" · ")+'</p>';
+  if(r.matchedPros&&r.matchedPros.length){
+    h+='<h3 class="mp">AIFD Pros whose own profile lists this</h3><p class="fine">Matched only on the tags they chose for their own profile'+(r.matchedOn&&r.matchedOn.length?" ("+r.matchedOn.map(esc).join(", ")+")":"")+'. Not a ranking or a recommendation.</p><div class="grid">'+r.matchedPros.map(proCard).join("")+'</div>';
+  }
+  h+='<p class="want"><b>Didn\'t quite cover it?</b> Send a follow-up question and say what\'s missing. Every question comes to AIFD: the good ones get checked and added to Edge, and if you ask for more, AIFD follows up by email.</p>';
+  $("#instOut").innerHTML=h;
+  $$("#instOut a[data-a]").forEach(function(a){a.addEventListener("click",function(e){if(goAnswer(a.getAttribute("data-a")))e.preventDefault()})});
+}
+function setInst(state){$("#inst").hidden=state==="idle";$("#instBusy").hidden=state!=="busy";$("#instOut").hidden=state!=="out";height()}
+function getAnswer(q,d,em){
+  var ctl=window.AbortController?new AbortController():null, t=ctl?setTimeout(function(){ctl.abort()},60000):0;
+  return fetch(ANSWER,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:q,door:d,email:em||""}),signal:ctl?ctl.signal:undefined})
+    .then(function(r){return r.json().catch(function(){return {success:false}})})
+    .then(function(j){clearTimeout(t);return j&&j.success&&j.answer?j:null})
+    .catch(function(){clearTimeout(t);return null});
+}
+var pendingSend=null;
+function sendQuestion(p,inst,status){ /* same webhook, type + fields as v3.3, so the GHL "Edge question" branch is unchanged */
+  var note=inst?("\n\n"+(inst.verified?"ANSWER SHOWN ("+(inst.label||"checked")+", id "+(inst.checked?inst.checked.id:"?")+"):":"INSTANT ANSWER (AI, not yet checked):")+"\n"+inst.answer+(inst.sources&&inst.sources.length?"\nSources: "+inst.sources.map(function(s){return s.url}).join(" , "):"")+(inst.matchedPros&&inst.matchedPros.length?"\nPros shown: "+inst.matchedPros.map(function(x){return x.name}).join(", "):"")):("\n\n(No instant answer: "+status+")");
+  return fetch(WEBHOOK,{method:"POST",keepalive:true,headers:{"Content-Type":"application/json"},body:JSON.stringify({
+    type:"edge-question",firstName:"",email:p.email,question:p.q,door:p.door,
+    instantAnswer:inst?inst.answer.slice(0,2500):"",instantStatus:status,
+    message:("[EDGE QUESTION] ("+p.door+") "+p.q+note).slice(0,4000),source:"Edge page - Ask a question"})});
+}
+window.addEventListener("pagehide",function(){if(pendingSend){var p=pendingSend;pendingSend=null;try{sendQuestion(p,null,"visitor left before the answer")}catch(_){}}});
+$("#askForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  var form=e.target,err=$("#aerr"),ok=$("#aok"),btn=$("#asend");err.hidden=true;ok.hidden=true;
+  var p={q:$("#aq").value.trim(),email:$("#aemail").value.trim(),door:door()};
+  if(!p.q||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(p.email)){err.textContent="Please add your question and a valid email.";err.hidden=false;height();return}
+  if(!READY){err.textContent="The question box opens very soon. Please check back in a day or two.";err.hidden=false;return}
+  btn.disabled=true;btn.textContent="Asking…";setInst("busy");pendingSend=p;
+  getAnswer(p.q,p.door,p.email).then(function(inst){
+    if(pendingSend!==p)return;
+    pendingSend=null;
+    if(inst){showInstant(inst);setInst("out")}else{setInst("idle")}
+    var st=inst?"answered":"worker error or daily limit";
+    return sendQuestion(p,inst,st)
+      .then(function(r){if(!r.ok)throw new Error(r.status);return r},function(){return new Promise(function(res){setTimeout(res,1500)}).then(function(){return sendQuestion(p,inst,st)})})
+      .then(function(r){if(!r.ok)throw new Error(r.status);
+        if(!inst){ok.textContent="Got it. Thanks! We couldn't answer this one instantly, so AIFD will answer you by email.";ok.hidden=false}
+        form.reset()})
+      .catch(function(){
+        err.textContent=inst?"Your answer is here, but we couldn't pass your question on to AIFD this time, so it won't be checked.":"Something went wrong sending that. Mind trying again?";
+        err.hidden=false});
+  }).then(function(){btn.disabled=false;btn.textContent="Ask →";height()});
+});
+
+/* ---------- start: view from the link ---------- */
+var aid=(new URLSearchParams(location.search).get("a")||"").replace(/[^a-z0-9-]/gi,"");
+if(!aid&&/^#qa-/.test(location.hash))aid=location.hash.slice(4).replace(/[^a-z0-9-]/gi,"");
+var hasQ=!!(new URLSearchParams(location.search).get("q")||"").trim();
+setView(hasQ||/view=pro|hire|produce/.test(location.hash)?"pr":"mk");
+if(aid&&document.getElementById("qa-"+aid))setTimeout(function(){goAnswer(aid)},300);
+})();
+
+/* ---------- AIFD News: baked headlines are the fallback; refresh from the read site. Text only. ---------- */
+(function(){
+  var list=document.getElementById("newsList"); if(!list||!window.fetch)return;
+  fetch("https://read.aifilmmakersdirectory.com/edge/news.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null}).then(function(d){
+    if(!d||!d.items||d.items.length<3)return;
+    var bed=list.getAttribute("data-ed")||""; if(bed&&(d.edition||"")<bed)return; /* 2026-12-15: never replace newer baked headlines with an older file */
+    var ok=/^https:\/\/aifilmmakersdirectory\.com\//, items=d.items.slice(0,3);
+    if(!items.every(function(i){return i&&typeof i.t==="string"&&i.t&&ok.test(i.u||"")}))return;
+    list.textContent="";
+    items.forEach(function(i){var li=document.createElement("li"),a=document.createElement("a");a.href=i.u;a.target="_top";a.textContent=i.t;li.appendChild(a);list.appendChild(li)});
+    var all=document.querySelector("#news .nall"); if(all&&ok.test(d.page||""))all.href=d.page;
+    var dt=document.getElementById("newsDate"),m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(d.edition||"");
+    if(dt&&m){var mo=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+m[2]-1];if(mo)dt.textContent=mo+" "+(+m[3])}
+    try{window.__edgeHeight()}catch(_){}
+  }).catch(function(){});
+})();
+
+/* ---------- Top 3 jobs: live from the Jobs & Gigs feed; past deadlines skipped (same rule as the builder) ----------
+   2026-12-13: AIFD briefs (Pro only) pinned above them, live from profiles.../jobs/briefs.json (built from the Jobs & Gigs
+   brief cards on publish). No file / bad file = keep the baked briefs. A written year wins; else the closest year. */
+(function(){
+  var sec=document.getElementById("jobs"),ul=document.getElementById("jobList"); if(!sec||!ul||!window.fetch)return;
+  var bg=document.getElementById("briefGroup"),bl=document.getElementById("briefList"),lbl=document.getElementById("jobsLbl");
+  var MON=["jan","feb","mar","apr","may","jun","jul","aug","sep","oct","nov","dec"];
+  var DL=/\b(?:apply|applications?|deadline|closes?|closing|until|by)\b[^.;]{0,40}?\b(jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})\b(?:,?\s+(20\d\d))?/i;
+  function deadline(j,week){
+    if(/^\d{4}-\d{2}-\d{2}$/.test(j.expires||""))return new Date(j.expires+"T23:59:59");
+    var m=DL.exec((j.tags||[]).join(" ")+" "+(j.summary||""));if(!m)return null;
+    var mo=MON.indexOf(m[1].slice(0,3).toLowerCase()),b=/^\d{4}-\d{2}-\d{2}$/.test(week||"")?new Date(week+"T12:00:00"):new Date();
+    if(m[3])return new Date(+m[3],mo,+m[2],23,59,59);
+    var best=null;[-1,0,1].forEach(function(k){var d=new Date(b.getFullYear()+k,mo,+m[2],23,59,59);if(!best||Math.abs(d-b)<Math.abs(best-b))best=d});return best;
+  }
+  function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n}
+  function vis(){
+    var nb=bl?bl.children.length:0,nj=ul.children.length;
+    if(bg)bg.hidden=!nb; if(lbl)lbl.hidden=!(nb&&nj); sec.hidden=!(nb||nj);
+    try{window.__edgeHeight()}catch(_){}
+  }
+  fetch("https://profiles.aifilmmakersdirectory.com/jobs/jobs.json?v="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(d){
+    if(!d||!Array.isArray(d.jobs))return;
+    var now=new Date();
+    var js=d.jobs.filter(function(j){
+      if(!j||typeof j.title!=="string"||typeof j.company!=="string"||!/^https:\/\//.test(j.url||""))return false;
+      if((j.tags||[]).some(function(t){return String(t).trim().toLowerCase()==="closed"}))return false;
+      var dl=deadline(j,d.week_of);return !(dl&&dl<now);
+    }).slice(0,3);
+    ul.textContent="";
+    js.forEach(function(j){var li=el("li"),a=el("a");a.href=j.url;a.target="_blank";a.rel="noopener";a.appendChild(el("span","jco",j.company));a.appendChild(el("span","jt",j.title));
+      var m=el("span","jmeta");if(j.pay)m.appendChild(el("span","jpay",String(j.pay)));m.appendChild(el("span",null,String((j.tags||[""])[0]||"")));a.appendChild(m);li.appendChild(a);ul.appendChild(li)});
+    var wk=document.getElementById("jobsWeek"),m2=/^(\d{4})-(\d{2})-(\d{2})$/.exec(d.week_of||"");
+    if(wk&&m2)wk.textContent="Week of "+["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+m2[2]-1]+" "+(+m2[3]);
+    vis();
+  }).catch(function(){});
+  if(!bl)return;
+  fetch("https://profiles.aifilmmakersdirectory.com/jobs/briefs.json?v="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(d){
+    if(!d||!Array.isArray(d.briefs))return;
+    var now=new Date(),PAGE="https://aifilmmakersdirectory.com/pages/jobs-gigs#briefs";
+    var bs=d.briefs.filter(function(b){
+      if(!b||typeof b.title!=="string"||!b.title||typeof b.company!=="string"||!b.company)return false;
+      var dl=deadline(b,null);return !(dl&&dl<now);
+    });
+    bl.textContent="";
+    bs.forEach(function(b){var li=el("li"),a=el("a");a.href=PAGE;a.target="_top";
+      var co=el("span","jco");co.appendChild(el("span","bk","AIFD brief"+(/^\d{1,4}$/.test(b.id||"")?" #"+b.id:"")));co.appendChild(document.createTextNode(b.company));a.appendChild(co);
+      a.appendChild(el("span","jt",b.title));
+      var tags=Array.isArray(b.tags)?b.tags.map(String):[],pay=typeof b.pay==="string"?b.pay:"",dl="";
+      for(var i=tags.length-1;i>=0;i--){if(tags[i]!==pay){dl=tags[i];break}}
+      var m=el("span","jmeta");if(pay)m.appendChild(el("span","jpay",pay));m.appendChild(el("span",null,dl));a.appendChild(m);
+      a.appendChild(el("span","bgo","Apply with your Pro profile →"));li.appendChild(a);bl.appendChild(li)});
+    vis();
+  }).catch(function(){});
+})();
+
+/* ---------- Films (Edge Picks data, v3.1). picks.json on the read site is the source of truth; no pick = section hidden.
+   Every field is checked and set as text; the player iframe loads only on play. ---------- */
+(function(){
+  var sec=document.getElementById("films"); if(!sec)return;
+  var LBL={day:"Film of the day",week:"Film of the week · AIFD member"},MO=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  var https=/^https:\/\/[^\s"<>]+$/,aifd=/^https:\/\/aifilmmakersdirectory\.com\/[^\s"<>]*$/,thumb=/^https:\/\/(i\.ytimg\.com|i\.vimeocdn\.com)\/[^\s"<>]+$/;
+  function hgt(){try{window.__edgeHeight()}catch(_){}}
+  function day(iso){var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(iso||"");return m&&MO[+m[2]-1]?MO[+m[2]-1]+" "+(+m[3]):""}
+  function ok(p,k){
+    if(!p||typeof p!=="object"||p.kind!==k)return false;
+    var id=String(p.video_id||""),vid=(p.platform==="youtube"&&/^[A-Za-z0-9_-]{11}$/.test(id))||(p.platform==="vimeo"&&/^\d+$/.test(id)&&/^[0-9a-f]*$/.test(p.vimeo_hash||""));
+    return !!(vid&&typeof p.title==="string"&&p.title&&typeof p.creator==="string"&&p.creator&&typeof p.why==="string"&&p.why
+      &&thumb.test(p.thumbnail||"")&&https.test(p.url||"")&&day(p.date)&&(k!=="week"||aifd.test(p.aifd_profile_url||"")));
+  }
+  function el(t,cls,txt){var e=document.createElement(t);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+  function ext(u,t){var a=el("a",null,t);a.href=u;a.target="_blank";a.rel="noopener";return a}
+  function card(p,k){
+    var c=el("article","pk pk-"+k);c.setAttribute("data-kind",k);
+    var b=el("button","pv");b.type="button";b.setAttribute("data-platform",p.platform);b.setAttribute("data-id",p.video_id);b.setAttribute("data-h",p.vimeo_hash||"");b.setAttribute("aria-label","Play "+p.title);
+    var im=el("img");im.src=p.thumbnail;im.alt="";im.loading="lazy";im.decoding="async";b.appendChild(im);b.appendChild(el("span","ptag",LBL[k]));
+    var pl=el("span","pplay");pl.setAttribute("aria-hidden","true");b.appendChild(pl);c.appendChild(b);
+    var body=el("div","pbody"),h=el("h3","ptitle");h.appendChild(ext(p.url,p.title));body.appendChild(h);
+    var by=el("p","pby","by ");by.appendChild(https.test(p.creator_url||"")?ext(p.creator_url,p.creator):document.createTextNode(p.creator));
+    by.appendChild(document.createTextNode(" · "));by.appendChild(el("span","pdate",day(p.date)));body.appendChild(by);
+    var q=el("blockquote","pwhy");q.appendChild(el("p",null,"“"+p.why+"”"));q.appendChild(el("footer",null,"Alex Vachon"));body.appendChild(q);
+    if(k==="week"){var a=el("a","more pprof","See their AIFD profile →");a.href=p.aifd_profile_url;a.target="_top";body.appendChild(a)}
+    c.appendChild(body);return c;
+  }
+  function render(d){
+    var grid=document.getElementById("pickGrid"),hl=document.getElementById("pickHistList"),hd=document.getElementById("pickHist");if(!grid||!hl||!hd)return;
+    var cur=["day","week"].filter(function(k){return ok(d[k],k)});
+    grid.textContent="";cur.forEach(function(k){grid.appendChild(card(d[k],k))});
+    sec.classList.toggle("has-day",cur.indexOf("day")>-1);sec.classList.toggle("has-week",cur.indexOf("week")>-1);sec.hidden=!cur.length;
+    var hist=(Array.isArray(d.history)?d.history:[]).filter(function(h){return h&&typeof h.title==="string"&&h.title&&https.test(h.url||"")&&day(h.date)}).slice(0,30);
+    hl.textContent="";hist.forEach(function(h){var li=el("li");li.appendChild(ext(h.url,h.title));li.appendChild(document.createTextNode(" "));
+      li.appendChild(el("span",null,"by "+String(h.creator||"")+" · "+day(h.date)));hl.appendChild(li)});
+    hd.hidden=!hist.length;hgt();
+  }
+  sec.addEventListener("click",function(e){
+    var b=e.target.closest&&e.target.closest("button.pv");if(!b)return;
+    var pf=b.getAttribute("data-platform"),id=b.getAttribute("data-id")||"",h=b.getAttribute("data-h")||"",src="";
+    if(pf==="youtube"&&/^[A-Za-z0-9_-]{11}$/.test(id))src="https://www.youtube-nocookie.com/embed/"+id+"?autoplay=1&rel=0&playsinline=1";
+    else if(pf==="vimeo"&&/^\d+$/.test(id)&&/^[0-9a-f]*$/.test(h))src="https://player.vimeo.com/video/"+id+"?autoplay=1"+(h?"&h="+h:"");
+    if(!src)return;
+    var f=document.createElement("iframe");f.src=src;f.className="pframe";f.title=b.getAttribute("aria-label")||"Video";
+    f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.setAttribute("allowfullscreen","");f.referrerPolicy="strict-origin-when-cross-origin";
+    var w=el("div","pv on");w.appendChild(f);b.parentNode.replaceChild(w,b);
+  });
+  if(!window.fetch)return;
+  fetch("https://read.aifilmmakersdirectory.com/edge/picks.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null}).then(function(d){
+    if(d&&typeof d==="object"&&"day" in d&&"week" in d)render(d);
+  }).catch(function(){});
+})();
+
+/* ---------- Trending on X: up to 3 posts Alex approved. Baked from trending-x.json; refreshed from the read site when
+   that file is shipped there. Built from text fields only (never raw HTML). X's widgets.js loads ONLY when there are posts. ---------- */
+(function(){
+  var sec=document.getElementById("trending"),grid=document.getElementById("xGrid"); if(!sec||!grid)return;
+  var XU=/^https:\/\/(x|twitter)\.com\/([A-Za-z0-9_]{1,15})\/status\/(\d+)$/,MO=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  var loaded=false;
+  function widgets(){if(loaded||!grid.children.length)return;loaded=true;var s=document.createElement("script");s.async=true;s.src="https://platform.twitter.com/widgets.js";s.charset="utf-8";
+    s.onload=function(){setTimeout(function(){try{window.__edgeHeight()}catch(_){}},1500)};document.body.appendChild(s)}
+  function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n}
+  function card(x){
+    var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(x.date||""),when=m?MO[+m[2]-1]+" "+(+m[3]):"on X";
+    var d=el("div","xcard"),bq=el("blockquote","twitter-tweet");bq.setAttribute("data-dnt","true");bq.setAttribute("data-theme","dark");
+    bq.appendChild(el("p",null,x.text));bq.appendChild(document.createTextNode("— "+(x.author||x.handle)+" (@"+x.handle+") "));
+    var a=el("a",null,when);a.href=x.url;bq.appendChild(a);d.appendChild(bq);
+    var l=el("a","more xlink","@"+x.handle+" on X →");l.href=x.url;l.target="_blank";l.rel="noopener";d.appendChild(l);return d;
+  }
+  widgets();
+  if(!window.fetch)return;
+  fetch("https://read.aifilmmakersdirectory.com/edge/trending-x.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null}).then(function(t){
+    if(!t||!Array.isArray(t.x))return;
+    var xs=t.x.filter(function(x){return x&&XU.test(x.url||"")&&typeof x.text==="string"&&x.text&&/^[A-Za-z0-9_]{1,15}$/.test(x.handle||"")}).slice(0,3);
+    grid.textContent="";xs.forEach(function(x){grid.appendChild(card(x))});sec.hidden=!xs.length;
+    widgets();try{window.__edgeHeight()}catch(_){}
+  }).catch(function(){});
+})();
+
+/* ---------- Edge app waitlist (v4: email only). Same Opt-In webhook, its own type -> GHL "Edge app waitlist" branch
+   (tag + note to Alex, nothing to the visitor). ---------- */
+(function(){
+  var form=document.getElementById("wlForm"); if(!form||!true)return;
+  var WH="https://services.leadconnectorhq.com/hooks/1yvm9VVGILR0xqz82DyY/webhook-trigger/9vxinLqWOFA0AsHGJ1QR";
+  form.addEventListener("submit",function(e){
+    e.preventDefault();
+    var err=document.getElementById("wlerr"),ok=document.getElementById("wlok"),btn=document.getElementById("wlsend");
+    var email=document.getElementById("wlemail").value.trim();
+    err.hidden=true;ok.hidden=true;
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){err.textContent="Please add a valid email.";err.hidden=false;try{window.__edgeHeight()}catch(_){}return}
+    btn.disabled=true;btn.textContent="Joining…";
+    var send=function(){return fetch(WH,{method:"POST",keepalive:true,headers:{"Content-Type":"application/json"},body:JSON.stringify({
+      type:"edge-app-waitlist",door:"waitlist",firstName:"",email:email,message:"[EDGE APP WAITLIST]",source:"Edge page - App waitlist"})})
+      .then(function(r){if(!r.ok)throw new Error(r.status);return r})};
+    send().catch(function(){return new Promise(function(res){setTimeout(res,1500)}).then(send)})
+      .then(function(){form.querySelector(".wlrow").hidden=true;ok.hidden=false;form.reset()})
+      .catch(function(){err.textContent="Something went wrong. Mind trying again?";err.hidden=false})
+      .then(function(){btn.disabled=false;btn.textContent="Join the waitlist";try{window.__edgeHeight()}catch(_){}});
+  });
+})();
+
+</script>
+<script>
+(function(){
+"use strict";
+/* v4 (2026-12-13): button text "Search →"; markup ids unchanged. AI Film Edge v2: whole-directory search in the "I'm hiring" door (2026-12-10).
+   Ported from advanced-search-widget-html-form-version.html (AI-Assisted Search):
+   - /parse-query on the AIFD search Worker turns free text / a pasted job post into labels from
+     AIFD's fixed taxonomy (paid model call; capped in the Worker, a failed or capped parse falls
+     back to name matching);
+   - the Worker's GET / returns the public listing fields of every AIFD profile;
+   - matching = each profile's OWN business_tags, never a judgement of quality.
+   Results are shown in three bands, disclosed on the page: Edge Pros (with their light),
+   other Pro members, free members (dimmer). */
+var API="https://aifd-search-proxy.cartouchecreations.workers.dev", AGENCY="692659aded9b38e8a6477227", WEBHOOK="https://services.leadconnectorhq.com/hooks/1yvm9VVGILR0xqz82DyY/webhook-trigger/9vxinLqWOFA0AsHGJ1QR", EDGE={"benjamin-berjon-ai-films": {"on": false, "conf": ""}, "gabriel-brien-crimson-spark-agency": {"on": true, "conf": "Said available on the AIFCA post, Tue Dec 8, 2026"}, "gavin-carlton-ai-films": {"on": false, "conf": ""}, "jeff-richter-beautiful-pictures-inc-": {"on": true, "conf": "Told Alex he is available now, Dec 12-13, 2026"}, "steve-tapia-pixel-storm-ai": {"on": true, "conf": "Told Alex he is available now, Dec 12-13, 2026"}, "vikrant-dubey-ai-film-production": {"on": false, "conf": ""}, "studio-of-worlds": {"on": false, "conf": ""}, "aya-alqaderi-a2z-world": {"on": true, "conf": "Confirmed available by AIFD in person, Tue Dec 8, 2026"}, "alex-lang-media": {"on": true, "conf": "Said available on the AIFCA post, Wed Dec 9, 2026"}, "nicholas-penrake-not-so-artificial-ai-filmmaker-london": {"on": true, "conf": "Said available on the AIFCA post, Dec 9, 2026"}}, SITE="https://aifilmmakersdirectory.com", PLANS="https://aifilmmakersdirectory.com/plans";
+var PARSE=API+"/parse-query", PROFILE=SITE+"/detail-page/";
+var SHOW=12;
+var $=function(s,r){return (r||document).querySelector(s)};
+var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+function height(){try{requestAnimationFrame(function(){window.parent.postMessage({type:"iframeHeight",height:document.body.scrollHeight},"*")})}catch(_){}}
+
+var RATES={"Starting rate: under $500":0,"Starting rate: $500+":500,"Starting rate: $1,000+":1000,"Starting rate: $2,000+":2000,
+  "Starting rate: $5,000+":5000,"Starting rate: $7,000+":7000,"Starting rate: $10,000+":10000};
+function nt(s){return String(s||"").toLowerCase().replace(/\s+/g,"")}
+var RATE_BY={};Object.keys(RATES).forEach(function(k){RATE_BY[nt(k)]={label:k,min:RATES[k]}});
+
+/* ---------- listing fetch (once per visit) ---------- */
+var allP=null;
+function fetchAll(){
+  if(!allP)allP=(async function(){
+    try{
+      var items=[],page=1,total=1;
+      do{
+        var r=await fetch(API+"?agency_id="+AGENCY+"&tags=business&page="+page+"&limit=200&sort=default");
+        var j=await r.json(); if(!j.success)throw new Error(j.message||"listing");
+        items=items.concat(j.data||[]); total=(j.pagination&&j.pagination.totalPages)||1; page++;
+      }while(page<=total&&page<=10);
+      return {items:items,error:false};
+    }catch(e){allP=null;return {items:[],error:true}}
+  })();
+  return allP;
+}
+
+/* ---------- name matching (same rules as AI-Assisted Search) ---------- */
+var GENERIC=new Set(["ai","films","film","studio","studios","the","and","of","media","creative","creator","creators","production","productions","agency","video","videos","filmmaker","filmmakers","videographer","editor","pvt","ltd","inc","llc","com","freelance","freelancer"]);
+var STOP=new Set(["find","me","looking","look","for","profile","profiles","search","show","the","an","to","of","who","is","page","want","need","see","get","where","his","her","their","named","called","by","on","aifd","directory","please","can","you","pull","up","open"]);
+function nn(s){return String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/['’]s\b/g,"").replace(/[^a-z0-9]+/g," ").trim()}
+function cands(c){
+  var raw=[c.business_name,[c.first_name,c.last_name].filter(Boolean).join(" ")];
+  String(c.first_name||"").split(/\s[-|]\s|\|/).forEach(function(p){raw.push(p);if(c.last_name)raw.push(p+" "+c.last_name)});
+  return Array.from(new Set(raw.map(nn).filter(Boolean)));
+}
+function byName(q,list,loose){
+  var Q=" "+nn(q)+" ", toks=Q.trim().split(" ").filter(function(t){return t.length>=2&&!STOP.has(t)&&!GENERIC.has(t)});
+  return list.filter(function(c){return cands(c).some(function(cand){
+    var t=cand.split(" ");
+    for(var i=0;i<t.length-1;i++){var a=t[i],b=t[i+1];if(a.length<3||b.length<3||GENERIC.has(a)||GENERIC.has(b))continue;if(Q.indexOf(" "+a+" "+b+" ")>-1)return true}
+    if(!loose||!toks.length)return false;
+    return toks.every(function(x){return t.indexOf(x)>-1||(x.length>=4&&t.some(function(y){return y.indexOf(x)===0}))});
+  })});
+}
+
+/* ---------- search ---------- */
+var last=null, lastPicks={niche:[],format:[],tool:[]};
+async function search(query){
+  var err=$("#derr"),btn=$("#dgo");err.hidden=true;
+  query=String(query||"").trim().slice(0,3000);
+  if(!query){err.textContent="Describe what you need first, or paste the job post.";err.hidden=false;return}
+  btn.disabled=true;btn.textContent="Searching…";
+  try{
+    var allPromise=fetchAll(), parsed={}, parseFailed=false, capped=false;
+    try{
+      var r=await fetch(PARSE,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({query:query})});
+      parsed=await r.json(); if(!parsed.success){capped=!!parsed.capped;throw new Error("parse")}
+    }catch(e){parsed={};parseFailed=true}
+    var lab=function(a){return (a||[]).map(function(x){return x.label})};
+    lastPicks={niche:lab(parsed.niches),format:lab(parsed.formats),tool:lab(parsed.tools)};
+    var picks=[].concat(lastPicks.niche,lastPicks.format,lastPicks.tool);
+    var prefs=(parsed.preferences||[]).map(function(x){return x.label});
+    var loc=parsed.location||"", budget=typeof parsed.budget_usd==="number"&&parsed.budget_usd>0?parsed.budget_usd:null, onsite=parsed.onsite_required===true;
+    var has=picks.length||loc||prefs.length||budget!==null;
+    var all=await allPromise;
+    if(all.error)throw new Error("listing");
+    var named=byName(query,all.items,!has);
+    var rows;
+    if(!has){rows=named.map(function(c){return {c:c,m:[],p:[],rate:null,over:false,remote:false,score:0}})}
+    else{
+      rows=all.items.map(function(c){
+        var set=new Set((c.business_tags||[]).map(function(t){return nt(t.label)}));
+        var m=picks.filter(function(l){return set.has(nt(l))}), p=prefs.filter(function(l){return set.has(nt(l))});
+        var rs=Array.from(set).map(function(t){return RATE_BY[t]}).filter(Boolean).sort(function(a,b){return a.min-b.min});
+        var rate=rs[0]||null;
+        return {c:c,m:m,p:p,rate:rate,over:budget!==null&&rate!==null&&rate.min>budget,remote:onsite&&set.has(nt("Remote only")),score:m.length};
+      });
+      if(picks.length)rows=rows.filter(function(x){return x.score>0});
+      else if(!loc&&!prefs.length)rows=rows.filter(function(x){return !x.over});
+      else if(!loc)rows=rows.filter(function(x){return x.p.length>0});
+      if(loc){
+        var needle=loc.toLowerCase(), near=rows.filter(function(x){return [x.c.city,x.c.state,x.c.country].filter(Boolean).join(" ").toLowerCase().indexOf(needle)>-1});
+        last={locNote:""};
+        if(near.length)rows=near;
+        else{
+          if(!picks.length&&!prefs.length)rows=[];
+          last.locNote=rows.length?"No profile in \""+loc+"\" lists this, so here is everyone else who does.":"No profile lists \""+loc+"\" yet.";
+        }
+      }
+      var ids=new Set(rows.map(function(x){return x.c._id||x.c.id}));
+      named.forEach(function(c){if(!ids.has(c._id||c.id))rows.unshift({c:c,m:[],p:[],rate:null,over:false,remote:false,score:99,named:true})});
+    }
+    render(rows,{query:query,picks:picks,loc:loc,parseFailed:parseFailed,capped:capped,total:all.items.length,locNote:loc&&last?last.locNote:""});
+  }catch(e){
+    err.textContent="The directory search couldn't load right now. Mind trying again in a minute? The Pros available now are listed below.";err.hidden=false;
+  }finally{btn.disabled=false;btn.textContent="Search →";height()}
+}
+
+function tier(c){return EDGE[c.slug]?1:(c.plan_type==="premium"?2:3)}
+function cmp(a,b){
+  var ea=EDGE[a.c.slug],eb=EDGE[b.c.slug];
+  return (b.score-a.score)||((eb&&eb.on?1:0)-(ea&&ea.on?1:0))||((a.over||a.remote)-(b.over||b.remote))||(b.p.length-a.p.length)||
+    String(a.c.business_name||a.c.first_name||"").localeCompare(String(b.c.business_name||b.c.first_name||""));
+}
+function card(x,t){
+  var c=x.c,e=EDGE[c.slug],name=c.business_name||c.first_name||"AIFD member",locn=[c.city,c.state,c.country].filter(Boolean).join(", ");
+  var pills="";
+  if(t===1)pills=e.on?'<span class="pill on"><svg class="lensd" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="200" fill="#ff4026"/><path d="M256 256H512A256 256 0 0 1 512 768H256Z" fill="#fff"/><circle class="lens" cx="512" cy="512" r="137.5" fill="#15a352"/></svg>Available now</span>':'<span class="pill off"><span class="dot"></span>Availability not confirmed</span>';
+  var badge=t<3?' · PRO':' · Free member';
+  var why=[];
+  if(x.named)why.push("Matches the name you typed.");
+  if(x.m.length)why.push("On their profile: "+x.m.slice(0,6).map(function(m){return "<b>"+esc(m)+"</b>"}).join(", "));
+  if(x.p.length)why.push("Also lists: "+x.p.slice(0,4).map(esc).join(", "));
+  if(x.rate)why.push(esc(x.rate.label)+(x.over?" (above your budget)":""));
+  if(x.remote)why.push("Remote only");
+  return '<article class="pro dir t'+t+'"><h3>'+esc(name)+'</h3><p class="who">'+esc(locn||"Location not listed")+badge+'</p>'+
+    (pills?'<div class="pills">'+pills+'</div>':'')+(t===1&&e.on&&e.conf?'<p class="conf">'+esc(e.conf)+'</p>':'')+
+    (why.length?'<p class="why">'+why.join("<br>")+'</p>':'')+
+    '<a class="view" href="'+PROFILE+encodeURIComponent(c.slug||"")+'" target="_blank" rel="noopener">See profile and work →</a></article>';
+}
+function band(id,rows,t,more){
+  var sec=$("#"+id),grid=$(".grid",sec),btn=$(".more",sec);
+  sec.hidden=!rows.length; if(!rows.length)return;
+  var lim=more?rows.length:Math.min(rows.length,SHOW);
+  grid.innerHTML=rows.slice(0,lim).map(function(x){return card(x,t)}).join("");
+  $(".n",sec).textContent=rows.length;
+  btn.hidden=lim>=rows.length; btn.textContent="Show all "+rows.length;
+  btn.onclick=function(){band(id,rows,t,true);height()};
+}
+function render(rows,info){
+  var b=[[],[],[]];
+  rows.forEach(function(x){b[tier(x.c)-1].push(x)});
+  b.forEach(function(r){r.sort(cmp)});
+  $("#dres").hidden=false;
+  var n=rows.length, on=b[0].filter(function(x){return EDGE[x.c.slug].on}).length;
+  var head=n?(n+(n===1?" AIFD profile lists":" AIFD profiles list")+" what you asked for, out of "+info.total+". "+b[0].length+" on Edge ("+on+" available now), "+b[1].length+" other Pro, "+b[2].length+" free."):
+    "No AIFD profile lists that yet. Post it as a brief below: Pro AI filmmakers who do it can apply.";
+  $("#dcount").textContent=head;
+  var notes=[];
+  if(info.picks.length)notes.push("We read your request as: "+info.picks.slice(0,10).map(esc).join(", ")+(info.loc?" · in "+esc(info.loc):"")+".");
+  if(info.parseFailed)notes.push(info.capped?"The smart reading is busy right now, so this search matched names only. Try again in a minute, or post a brief.":"We couldn't read the details of that, so this search matched names only.");
+  if(info.locNote)notes.push(esc(info.locNote));
+  $("#dnote").innerHTML=notes.join("<br>"); $("#dnote").hidden=!notes.length;
+  $("#b1empty").hidden=!!b[0].length||!n;
+  band("b1",b[0],1);band("b2",b[1],2);band("b3",b[2],3);
+  if(!b[0].length&&n)$("#b1").hidden=true;
+  var bf=$("#bq"); if(bf&&!bf.value)bf.value=info.query;
+  $("#dres").scrollIntoView({behavior:"smooth",block:"start"});
+  height();
+}
+
+$("#dsearch").addEventListener("submit",function(e){e.preventDefault();search($("#dq").value)});
+$("#dq").addEventListener("keydown",function(e){if(e.key==="Enter"&&(e.metaKey||e.ctrlKey)){e.preventDefault();search($("#dq").value)}});
+
+/* ---------- brief form: same payload as AI-Assisted Search, so the "Brief" workflow branch is unchanged ---------- */
+$("#briefForm").addEventListener("submit",async function(e){
+  e.preventDefault();
+  var err=$("#berr"),ok=$("#bok"),btn=$("#bsend");err.hidden=true;ok.hidden=true;
+  var v=function(id){return $("#"+id).value.trim()};
+  var brief=v("bq"),first=v("bfirst"),lastN=v("blast"),email=v("bemail"),company=v("bco"),budget=v("bbudget"),deadline=v("bdead");
+  if(!brief||!first||!lastN||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){err.textContent="Tell us what you need made, plus your name and a valid email.";err.hidden=false;height();return}
+  btn.disabled=true;btn.textContent="Sending…";
+  try{
+    var r=await fetch(WEBHOOK,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({
+      type:"brief",firstName:first,lastName:lastN,email:email,company:company,brief:brief,budget:budget,deadline:deadline,
+      message:"[BRIEF] "+(budget?budget+" | ":"")+(deadline?"Deadline: "+deadline+" | ":"")+brief,
+      source:"AI-Assisted Search - Employer Brief",entry:"edge",
+      picks:lastPicks})});
+    if(!r.ok)throw new Error(r.status);
+    ok.hidden=false;e.target.reset();
+  }catch(_){err.textContent="Something went wrong sending that. Mind trying again?";err.hidden=false}
+  finally{btn.disabled=false;btn.textContent="Post my brief";height()}
+});
+
+/* ---------- ?q= links (old AI-Assisted Search links are forwarded here) ---------- */
+var q=(new URLSearchParams(location.search).get("q")||"").trim().slice(0,1000);
+if(q){$("#dq").value=q;try{if(window.__edgeGo)window.__edgeGo("door-hire")}catch(_){}search(q)}
+})();
+
+</script>
+</body></html>
